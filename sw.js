@@ -1,7 +1,7 @@
 // Paso a Py sin conexión. Guarda la app completa en el dispositivo la primera vez que se abre
 // con internet; después responde desde esa copia y, si hay red, la actualiza por detrás.
 // Al publicar cambios hay que subir VERSION para que los teléfonos descarguen la copia nueva.
-const VERSION = "paso-a-py-v2";
+const VERSION = "paso-a-py-v3";
 const CACHE_FUENTES = "paso-a-py-fuentes";
 const ARCHIVOS = [
   "./",
@@ -21,9 +21,12 @@ const ARCHIVOS = [
 const HOJA_FUENTES = "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Figtree:wght@400..700&family=JetBrains+Mono:wght@400..600&display=swap";
 
 // Las tipografías son un extra: si no se pueden guardar, la app usa las del sistema.
+// Se guardan cuando la página lo pide (mensaje "guardar-fuentes"), nunca durante la instalación,
+// para que un servidor de fuentes lento no retrase la copia sin conexión.
 async function guardarFuentes() {
   try {
     const cache = await caches.open(CACHE_FUENTES);
+    if (await cache.match(HOJA_FUENTES)) return;
     const hoja = await fetch(HOJA_FUENTES);
     if (!hoja.ok) return;
     const css = await hoja.clone().text();
@@ -41,7 +44,6 @@ self.addEventListener("install", evento => {
   evento.waitUntil((async () => {
     const cache = await caches.open(VERSION);
     await cache.addAll(ARCHIVOS.map(a => new Request(a, { cache: "reload" })));
-    await guardarFuentes();
     await self.skipWaiting();
   })());
 });
@@ -52,6 +54,10 @@ self.addEventListener("activate", evento => {
     await Promise.all(llaves.filter(k => k.startsWith("paso-a-py-v") && k !== VERSION).map(k => caches.delete(k)));
     await self.clients.claim();
   })());
+});
+
+self.addEventListener("message", evento => {
+  if (evento.data === "guardar-fuentes") evento.waitUntil(guardarFuentes());
 });
 
 self.addEventListener("fetch", evento => {

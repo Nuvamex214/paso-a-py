@@ -865,7 +865,11 @@
   conectarNube();
   try {
     if (!window.claude && "serviceWorker" in navigator) {
-      navigator.serviceWorker.ready.then(() => { copiaLista = true; pintarConexion(); }).catch(() => {});
+      navigator.serviceWorker.ready.then(registro => {
+        copiaLista = true;
+        pintarConexion();
+        try { if (registro.active) registro.active.postMessage("guardar-fuentes"); } catch (e) { /* las fuentes son opcionales */ }
+      }).catch(() => {});
     }
   } catch (e) { /* sin copia local */ }
 })();
