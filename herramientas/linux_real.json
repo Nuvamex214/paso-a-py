@@ -1,0 +1,12764 @@
+{
+"0056edfd366eac63": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"a.txt b.txt\n"
+]
+},
+"00a0706109862536": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"fotos/gato.jpg": {
+"c": "",
+"m": "744",
+"t": "f"
+},
+"fotos/perro.jpg": {
+"c": "",
+"m": "744",
+"t": "f"
+},
+"fotos/playa.jpg": {
+"c": "",
+"m": "744",
+"t": "f"
+},
+"respaldo/gato.jpg": null,
+"respaldo/perro.jpg": null,
+"respaldo/playa.jpg": null
+},
+"salidas": []
+},
+"01390d519e49347c": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {},
+"salidas": []
+},
+"020d4e54f9c6dc23": {
+"codigos": [
+0,
+1,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"INFO inicio\nERROR disco lleno\nError de red\n",
+"",
+"ERROR disco lleno\nError de red\n"
+]
+},
+"03641b2bad6392cd": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"plan.sh": {
+"c": "echo plan\n",
+"m": "764",
+"t": "f"
+}
+},
+"salidas": [
+""
+]
+},
+"04d8ec4c192a24fd": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"",
+"notas.txt\n"
+]
+},
+"0566255c10b74b68": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"fotos  notas.txt\n",
+".  ..  .bashrc  fotos  notas.txt\n"
+]
+},
+"0586cc3784688491": {
+"codigos": [
+2,
+1,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"ls: cannot access 'proyectos': No such file or directory\n",
+"bash: cd: proyectos: No such file or directory\n",
+"/home/ana\n"
+]
+},
+"05a0a67c8ff7e990": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"",
+"-rw----r-- 1 ana ana 5 Dec 29 03:07 nota.txt\n"
+]
+},
+"0800aae5f5b901e9": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"Estoy en pwd\n"
+]
+},
+"088fb07186b54c35": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"notas.txt": {
+"c": "hola\n",
+"m": "744",
+"t": "f"
+},
+"pruebas": null,
+"viejo.txt": null
+},
+"salidas": [
+""
+]
+},
+"096117b9120b24c7": {
+"codigos": [
+0,
+0,
+0,
+0,
+2,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"/home/ana/fotos\ngato.jpg\n",
+"/home/ana/docs\n",
+"x=/home/ana/fotos\n",
+"/home/ana/bin:/home/ana/x\n",
+"~/fotos\nls: cannot access '~/fotos': No such file or directory\n",
+"/home/ana /home/ana/a a~ =~ /home/ana\n",
+"bash: fotos/../x: No such file or directory\nfin\n"
+]
+},
+"0a36d6f5d3d3c46b": {
+"codigos": [
+127,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"bash: lista.txt: command not found\n",
+"pan\nleche\n"
+]
+},
+"0aac39423f7d5a15": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {
+"respaldo.sh": {
+"c": "echo \"Respaldo listo\"\n",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": [
+"",
+"Respaldo listo\n"
+]
+},
+"0b1c2af94cf39049": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {},
+"salidas": []
+},
+"0b4e8c0bb9a3eb15": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"diario.txt": {
+"c": "querido diario\n",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": []
+},
+"0cbf08b770eea6d1": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"INFO inicio\nERROR disco lleno\nINFO copia lista\nAVISO poca memoria\n",
+"INFO inicio\nINFO copia lista\n"
+]
+},
+"0cd14908b0570657": {
+"codigos": [
+0,
+0,
+2,
+0,
+0,
+0,
+0,
+0,
+0,
+1,
+0,
+0,
+0,
+2,
+0,
+0,
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"a.txt c1.txt c2.txt\n",
+"[z-a]*\n",
+"ls: cannot access '[a-Z]*': No such file or directory\n",
+"1024\n",
+"9\n",
+"26\n",
+"porDefecto\n",
+"4 hola\n",
+"uno\ndos\n",
+"0\n",
+"5000\n",
+"bash: line 1: break: only meaningful in a `for', `while', or `until' loop\n1\nbash: line 1: break: only meaningful in a `for', `while', or `until' loop\n2\n",
+"Beta.txt  a.txt  c1.txt  c2.txt\n",
+"bash: syntax error near unexpected token `newline'\n",
+"a\n\nb\n",
+"3 1 -2\n",
+"c1.txt c2.txt\n",
+"Beta.txt c1.txt c2.txt\n",
+""
+]
+},
+"0d01c5b40d3447bb": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"reporte.txt": {
+"c": "Reporte del taller\nErrores: 2\n",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": [
+""
+]
+},
+"0daa8d1f812c501f": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"prepara.sh": {
+"c": "#!/bin/bash\n# prepara la carpeta de trabajo\nmkdir trabajo\ntouch trabajo/plan.txt\necho \"Carpeta lista\"\n",
+"m": "755",
+"t": "f"
+}
+},
+"salidas": [
+""
+]
+},
+"0dc5eada08c597af": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"comprar pan\nllamar a luis\n"
+]
+},
+"0e02fc1638987979": {
+"codigos": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"7\n",
+"docs\nfotos\n",
+"10\n",
+"3\n",
+"3\n",
+"lista.txt\nnotas.txt\nnumeros.txt\n",
+"vacia\nregistro.log\nnumeros.txt\nnotas.txt\nlista.txt\nfotos\ndocs\n",
+"2\n",
+"hola\n",
+"hola\n",
+"gato.jpg\nperro.jpg\n",
+"ls: cannot access 'nada': No such file or directory\n0\n",
+"3\n",
+"pan\n",
+"6\n",
+"9\n",
+"2\n",
+"10\n",
+"cafe\nleche\n",
+"9\n",
+"gato.jpg\nperro.jpg\n",
+"pan\npan\nleche\nhuevo\n",
+"1\n",
+"5\n",
+"cat: nada: No such file or directory\n0\n",
+"hola\n",
+"perro.jpg\n",
+"cuenta.txt\ndocs\nfotos\nlista.txt\nnotas.txt\nnumeros.txt\norden.txt\nregistro.log\nt.txt\nvacia\n",
+"7 solo.txt\n",
+""
+]
+},
+"0e07fbfd5d1c779d": {
+"codigos": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+1,
+0,
+2,
+0,
+2,
+0,
+0,
+0,
+0,
+0,
+1,
+0,
+2,
+0,
+0,
+0,
+0,
+1,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+2,
+2,
+2,
+2
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"pan\npan\npan\n",
+"1:pan\n3:pan\n6:pan\n",
+"3\n",
+"leche\ncafe\nleche\n",
+"hola mundo\nHola Ana\n",
+"hola mundo\n",
+"docs/a.txt:hola mundo\ndocs/b.txt:hola otra vez\n",
+"docs/a.txt:hola mundo\ndocs/b.txt:hola otra vez\n",
+"docs/a.txt\ndocs/b.txt\n",
+"",
+"1\n",
+"grep: nada: No such file or directory\n",
+"2\n",
+"grep: fotos: Is a directory\n",
+"08:05 ERROR disco lleno\n08:09 ERROR disco lleno\n",
+"2\n",
+"2:08:05 ERROR disco lleno\n4:08:09 ERROR disco lleno\n",
+"08:00 INFO inicio\n08:05 ERROR disco lleno\n08:07 INFO reintento\n08:09 ERROR disco lleno\n",
+"08:00 INFO inicio\n08:05 ERROR disco lleno\n08:07 INFO reintento\n08:09 ERROR disco lleno\n08:10 AVISO lento\n",
+"",
+"2:08:05 ERROR disco lleno\n4:08:09 ERROR disco lleno\n",
+"Usage: grep [OPTION]... PATTERNS [FILE]...\nTry 'grep --help' for more information.\n",
+"docs/a.txt:1:hola mundo\ndocs/b.txt:1:hola otra vez\n",
+"docs/a.txt:1\ndocs/b.txt:1\n",
+"hola mundo\nhola otra vez\n",
+"3\n",
+"0\n",
+"leche\nleche\n",
+"pan\npan\ncafe\npan\n",
+"pan\npan\ncafe\npan\n",
+"leche\ncafe\nleche\n",
+"2\n",
+"docs/a.txt:Hola Ana\n",
+"registro.log:08:05 ERROR disco lleno\nregistro.log:08:09 ERROR disco lleno\n",
+"docs/a.txt:hola mundo\ndocs/b.txt:hola otra vez\n",
+"grep: invalid option -- 'K'\nUsage: grep [OPTION]... PATTERNS [FILE]...\nTry 'grep --help' for more information.\n",
+"grep: lleno: No such file or directory\nregistro.log:08:05 ERROR disco lleno\nregistro.log:08:09 ERROR disco lleno\n",
+"lista.txt:3\ngrep: nada: No such file or directory\n",
+"docs/a.txt:1:hola mundo\ngrep: nada: No such file or directory\ndocs/b.txt:1:hola otra vez\n"
+]
+},
+"0e1c2be3acc44d41": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"#!/bin/bash\necho \"Hola, $1\"\n",
+"Hola, Ana Luisa\n"
+]
+},
+"0e4aafd4e5bceb92": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"fotos/gato.jpg": null,
+"fotos/perro.jpg": null,
+"fotos/playa.jpg": null,
+"gato.jpg": {
+"c": "",
+"m": "744",
+"t": "f"
+},
+"lista.txt": {
+"c": "pan\nleche\n",
+"m": "744",
+"t": "f"
+},
+"notas.txt": {
+"c": "regar las plantas\n",
+"m": "744",
+"t": "f"
+},
+"perro.jpg": {
+"c": "",
+"m": "744",
+"t": "f"
+},
+"playa.jpg": {
+"c": "",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": []
+},
+"0ef69481b3b51788": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"contenido.txt": {
+"c": "gato.jpg\nplaya.jpg\n",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": [
+""
+]
+},
+"0f0b7f4b73ceac99": {
+"codigos": [
+1
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"bash: cd: notas.txt: Not a directory\n"
+]
+},
+"11ceee91cf3dc674": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"fotos  notas.txt  prueba.sh\n",
+"no\n"
+]
+},
+"125194a4e64d6c5c": {
+"codigos": [
+1
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"todo.txt": {
+"c": "hola\ncat: nada: No such file or directory\n",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": [
+""
+]
+},
+"128fa5b879efa1b4": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"Ana y Luis\n"
+]
+},
+"1352f07903fe0734": {
+"codigos": [
+0,
+0,
+2,
+0,
+0,
+0,
+0,
+0,
+1,
+0,
+0,
+0,
+2,
+0,
+0,
+0,
+0,
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"a.txt c1.txt c2.txt\n",
+"[z-a]*\n",
+"ls: cannot access '[a-Z]*': No such file or directory\n",
+"1024\n",
+"9\n",
+"porDefecto\n",
+"4 hola\n",
+"uno\ndos\n",
+"0\n",
+"5000\n",
+"bash: line 1: break: only meaningful in a `for', `while', or `until' loop\n1\nbash: line 1: break: only meaningful in a `for', `while', or `until' loop\n2\n",
+"Beta.txt  a.txt  c1.txt  c2.txt\n",
+"bash: syntax error near unexpected token `newline'\n",
+"a\n\nb\n",
+"3 1 -2\n",
+"c1.txt c2.txt\n",
+"Beta.txt c1.txt c2.txt\n",
+"",
+"uno\ndos\n",
+"mv: not replacing 'c1.txt'\na.txt\n"
+]
+},
+"136d04a4b848800a": {
+"codigos": [
+1,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"rmdir: failed to remove 'viejo': Directory not empty\n",
+"notas.txt  viejo\n"
+]
+},
+"1488a078aeacb25f": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"viejo": {
+"c": null,
+"m": "755",
+"t": "d"
+}
+},
+"salidas": [
+""
+]
+},
+"1570a63873b66137": {
+"codigos": [
+0,
+0,
+0,
+1
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"",
+"",
+"gato.jpg\n",
+"rmdir: failed to remove 'notas.txt': Not a directory\n"
+]
+},
+"15aa7c3a63eabfde": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"gato.jpg  sol.jpg\n",
+"/home/ana\n"
+]
+},
+"170700e32574f693": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"Ana y Luis\n"
+]
+},
+"170839503f6699a4": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"a.tmp": {
+"c": "",
+"m": "744",
+"t": "f"
+},
+"b.tmp": {
+"c": "",
+"m": "744",
+"t": "f"
+},
+"c.tmp": {
+"c": "",
+"m": "744",
+"t": "f"
+},
+"fotos/gato.jpg": {
+"c": "",
+"m": "744",
+"t": "f"
+},
+"fotos/perro.jpg": {
+"c": "",
+"m": "744",
+"t": "f"
+},
+"fotos/playa.jpg": {
+"c": "",
+"m": "744",
+"t": "f"
+},
+"textos/compras.txt": {
+"c": "pan\nleche\n",
+"m": "744",
+"t": "f"
+},
+"textos/notas.txt": {
+"c": "regar las plantas\n",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": []
+},
+"17a9b51cc3f20a76": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana/fotos",
+"cwds": [
+"/home/ana/fotos",
+"/home/ana/fotos"
+],
+"estado": {},
+"salidas": [
+"gato.jpg  sol.jpg\n",
+"gato.jpg  sol.jpg\n"
+]
+},
+"18bf1e6de57c6b9f": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"notas.txt": {
+"c": "hola\n",
+"m": "744",
+"t": "f"
+},
+"pruebas": {
+"c": null,
+"m": "755",
+"t": "d"
+},
+"viejo.txt": {
+"c": "ya no sirve\n",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": []
+},
+"1922e879049d4e20": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"",
+"pan\nleche\ncafe\n"
+]
+},
+"1992305a8d2d8d79": {
+"codigos": [
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {
+"hola.sh": null,
+"scripts/hola.sh": {
+"c": "#!/bin/bash\necho \"Hola otra vez\"\n",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": [
+"",
+"",
+"Hola otra vez\n"
+]
+},
+"19bf3182b7bdf398": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"errores.txt": {
+"c": "ERROR proyector sin cable\nERROR falta cafe\n",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": [
+"listo\n"
+]
+},
+"19dd2209e0872738": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"plan.sh": {
+"c": "echo plan\n",
+"m": "754",
+"t": "f"
+}
+},
+"salidas": [
+""
+]
+},
+"1adc408f03cb854d": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"borrador.txt": {
+"c": "Mi tarea\n",
+"m": "644",
+"t": "f"
+},
+"final.txt": null,
+"viejos/borrador.txt": null
+},
+"salidas": []
+},
+"1af431921e0cbc92": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"notas.txt": {
+"c": "hola\n",
+"m": "744",
+"t": "f"
+},
+"pruebas": null,
+"viejo.txt": null
+},
+"salidas": [
+""
+]
+},
+"1b7c82163bcc2640": {
+"codigos": [
+1,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"rmdir: failed to remove 'mis/fotos': No such file or directory\n",
+"'mis fotos'   notas.txt\n"
+]
+},
+"1b99802c43088588": {
+"codigos": [
+1,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"rmdir: failed to remove 'mis': No such file or directory\nrmdir: failed to remove 'fotos': No such file or directory\n",
+"'mis fotos'   notas.txt\n"
+]
+},
+"1bf387a9e2f3ee92": {
+"codigos": [
+0,
+1,
+1,
+1,
+1,
+0,
+2,
+2,
+0,
+0,
+1,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana/otra",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"gato.jpg  sub\n",
+"ls: cannot access 'fotos/gato.jpg': Permission denied\nls: cannot access 'fotos/sub': Permission denied\ntotal 0\n-????????? ? ? ? ?            ? gato.jpg\nd????????? ? ? ? ?            ? sub\n",
+"ls: cannot access 'fotos/..': Permission denied\nls: cannot access 'fotos/gato.jpg': Permission denied\nls: cannot access 'fotos/.': Permission denied\nls: cannot access 'fotos/sub': Permission denied\ntotal 0\nd????????? ? ? ? ?            ? .\nd????????? ? ? ? ?            ? ..\n-????????? ? ? ? ?            ? gato.jpg\nd????????? ? ? ? ?            ? sub\n",
+"bash: cd: fotos: Permission denied\n",
+"cat: fotos/gato.jpg: Permission denied\n",
+"drw-r--r-- 3 ana ana 4096 Dec 29 04:10 fotos\n",
+"ls: cannot access 'fotos/gato.jpg': Permission denied\n",
+"ls: cannot open directory 'otra': Permission denied\n",
+"/home/ana/otra\n",
+"",
+"touch: cannot touch 'fotos/nuevo.txt': Permission denied\n",
+"total 8\n-rw-r--r-- 1 ana ana    5 Dec 29 04:10 gato.jpg\ndrwxr-xr-x 2 ana ana 4096 Dec 29 04:10 sub\n"
+]
+},
+"1bf7511be655cc4e": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"echo": null,
+"musica": {
+"c": null,
+"m": "755",
+"t": "d"
+},
+"videos": {
+"c": null,
+"m": "755",
+"t": "d"
+},
+"y": null
+},
+"salidas": [
+""
+]
+},
+"1c31242471e4fd29": {
+"codigos": [
+1,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"cp: cannot stat '?.jpg': No such file or directory\n",
+""
+]
+},
+"1c7548dae599b670": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"fotos": null,
+"textos": null
+},
+"salidas": []
+},
+"1cce206bdda40e09": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"/home/ana\n"
+]
+},
+"1da2fa0e9b08f997": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {},
+"salidas": []
+},
+"1e7e2d7749b0c794": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {
+"fotos/gato.jpg": {
+"c": "",
+"m": "744",
+"t": "f"
+},
+"fotos/perro.jpg": {
+"c": "",
+"m": "744",
+"t": "f"
+},
+"fotos/playa.jpg": {
+"c": "",
+"m": "744",
+"t": "f"
+},
+"respaldo/gato.jpg": {
+"c": "",
+"m": "744",
+"t": "f"
+},
+"respaldo/perro.jpg": {
+"c": "",
+"m": "744",
+"t": "f"
+},
+"respaldo/playa.jpg": {
+"c": "",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": [
+"",
+"gato.jpg  perro.jpg  playa.jpg\n"
+]
+},
+"1f5fae45caf28f1d": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {},
+"salidas": []
+},
+"1f85534819f5a1ff": {
+"codigos": [
+1,
+1,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"bash: cd: proyectos: No such file or directory\n",
+"bash: cd: proyectos: No such file or directory\n",
+"/home/ana\n"
+]
+},
+"1f8608b2d0dda5cd": {
+"codigos": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+2,
+2,
+2,
+2,
+2,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+2,
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana/d",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"",
+"docs  fotos  lista.txt  notas.txt  numeros.txt  r.tar.gz  registro.log  vacia\n",
+"fotos/\nfotos/perro.jpg\nfotos/gato.jpg\n",
+".:\nfotos\n\n./fotos:\ngato.jpg  perro.jpg\n",
+"",
+"docs/\ndocs/a.txt\ndocs/b.txt\n",
+"fotos/\nfotos/perro.jpg\nfotos/gato.jpg\n",
+"tar (child): nada.tar.gz: Cannot open: No such file or directory\ntar (child): Error is not recoverable: exiting now\ntar: Child returned status 2\ntar: Error is not recoverable: exiting now\n",
+"tar: nada: Cannot stat: No such file or directory\ntar: Exiting with failure status due to previous errors\n",
+"tar: You must specify one of the '-Acdtrux', '--delete' or '--test-label' options\nTry 'tar --help' or 'tar --usage' for more information.\n",
+"\ngzip: stdin: not in gzip format\ntar: Child returned status 1\ntar: Error is not recoverable: exiting now\n",
+"tar: Cowardly refusing to create an empty archive\nTry 'tar --help' or 'tar --usage' for more information.\n",
+"3\n",
+"fotos/\nfotos/perro.jpg\nfotos/gato.jpg\n",
+"fotos\n",
+"gato.jpg  perro.jpg\n",
+"",
+"notas.txt\nlista.txt\n",
+"pan\nleche\nhuevo\n",
+"fotos/\nfotos/perro.jpg\nfotos/gato.jpg\n",
+"vacia/\nvacia/fotos/\nvacia/fotos/perro.jpg\nvacia/fotos/gato.jpg\n",
+"tar: nada: Cannot open: No such file or directory\ntar: Error is not recoverable: exiting now\n",
+"tar: Removing leading `../' from member names\n",
+"docs/\ndocs/a.txt\ndocs/b.txt\n",
+".  ..  docs\n"
+]
+},
+"200447ee299fc8c9": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {},
+"salidas": []
+},
+"2013745576242884": {
+"codigos": [
+0,
+1
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"08:00 inicio\n08:05 entra ana\n08:09 copia lista\n08:12 falla la red\n",
+"cat: 2: No such file or directory\n     1  08:00 inicio\n     2  08:05 entra ana\n     3  08:09 copia lista\n     4  08:12 falla la red\n"
+]
+},
+"21768f50131cf3ac": {
+"codigos": [
+1,
+0,
+1,
+0,
+0,
+0,
+0,
+0,
+1,
+0,
+0,
+0,
+0,
+0,
+0,
+1
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"cp: cannot create regular file 'nada/': Not a directory\n",
+"docs  fotos  lista.txt  notas.txt  numeros.txt  registro.log  vacia\n",
+"mv: cannot move 'notas.txt' to 'nada/': Not a directory\n",
+"docs  fotos  lista.txt  notas.txt  numeros.txt  registro.log  vacia\n",
+"",
+"gato.jpg  perro.jpg\n",
+"",
+"a.txt  b.txt\n",
+"touch: setting times of 'nada/': No such file or directory\n",
+"",
+"nueva2\n",
+"",
+"gato.jpg  notas.txt  perro.jpg\n",
+"",
+"lista.txt\n",
+"cat: notas.txt/: Not a directory\n"
+]
+},
+"219fd8006c6608c0": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"gastos.txt": {
+"c": "luz 300\nagua 120\nluz 280\nagua 115\n",
+"m": "644",
+"t": "f"
+}
+},
+"salidas": [
+""
+]
+},
+"2220c3c86db30036": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"fotos/gato.jpg": {
+"c": "",
+"m": "744",
+"t": "f"
+},
+"fotos/perro.jpg": {
+"c": "",
+"m": "744",
+"t": "f"
+},
+"respaldo/gato.jpg": null,
+"respaldo/perro.jpg": null
+},
+"salidas": []
+},
+"2248f3b76765c07e": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"08:00 inicio\n08:05 entra ana\n08:09 copia lista\n08:12 falla la red\n",
+"08:00 inicio\n08:05 entra ana\n"
+]
+},
+"227741d6087497ab": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"bash: cd: respaldo: No such file or directory\nfalta respaldo\n"
+]
+},
+"228a2b2e21b8acf8": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"revisa.sh: line 2: [-f: command not found\n"
+]
+},
+"22fef5c2b9345cf3": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"fotos  notas.txt\n",
+"total 8\ndrwxr-xr-x 2 ana ana 4096 Dec 29 03:03 fotos\n-rw-r--r-- 1 ana ana   10 Dec 29 03:03 notas.txt\n"
+]
+},
+"23fea1e22d1f37f1": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana/servidor",
+"cwds": [
+"/home/ana/servidor"
+],
+"estado": {},
+"salidas": [
+"23:40 AVISO queda poco disco\n00:30 AVISO disco casi lleno\n01:15 ERROR Disco lleno\n"
+]
+},
+"249143f51e0954e3": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"conteo.txt": {
+"c": "      2 ana\n      3 luis\n      1 rosa\n",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": [
+""
+]
+},
+"2496f4f0f0dfbe49": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"-rw------- 1 ana ana 15 Dec 29 03:07 diario.txt\n"
+]
+},
+"249ed858678e0151": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"-rwxr-x--- 1 ana ana 17 Dec 29 03:09 hola.sh\n"
+]
+},
+"24ca48b68bdec72f": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"",
+"notas.txt\n"
+]
+},
+"24cedc54648ec2d6": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"hola.sh": {
+"c": "#!/bin/bash\necho \"Hola\"\n",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": []
+},
+"25fdb4da4cda6c0c": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {
+"privado": {
+"c": null,
+"m": "700",
+"t": "d"
+}
+},
+"salidas": [
+"",
+"total 20\n-rw------- 1 ana ana   15 Dec 29 03:09 diario.txt\ndrwxr-xr-x 2 ana ana 4096 Dec 29 03:09 fotos\ndrwx------ 2 ana ana 4096 Dec 29 03:09 privado\n-rwxr--r-- 1 ana ana   22 Dec 29 03:09 respaldo.sh\n-rw-r--r-- 1 ana ana   11 Dec 29 03:09 tareas.txt\n"
+]
+},
+"282fc398689a8d72": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"-rw-r--r-- 1 ana ana 5 Dec 29 03:07 nota.txt\n"
+]
+},
+"283cc21548e80010": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"Estoy en \n"
+]
+},
+"299b8b67313c1122": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"viejo": null
+},
+"salidas": [
+""
+]
+},
+"2a574fdc952556c7": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"notas.txt": {
+"c": "hola\n",
+"m": "744",
+"t": "f"
+},
+"pruebas": null,
+"viejo.txt": null
+},
+"salidas": [
+""
+]
+},
+"2b4cf6b28cfd5e0b": {
+"codigos": [
+0,
+0,
+1,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"hola\n",
+"-r--r--r-- 1 ana ana 5 Dec 29 03:07 nota.txt\n",
+"bash: nota.txt: Permission denied\n",
+""
+]
+},
+"2ba253ede4035852": {
+"codigos": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+2,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+2,
+2,
+0,
+2,
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"/home/ana\n",
+"docs  fotos  lista.txt  notas.txt  numeros.txt  registro.log  vacia\n",
+".   .oculto  fotos      notas.txt    registro.log\n..  docs     lista.txt  numeros.txt  vacia\n",
+".oculto  docs  fotos  lista.txt  notas.txt  numeros.txt  registro.log  vacia\n",
+"docs\nfotos\nlista.txt\nnotas.txt\nnumeros.txt\nregistro.log\nvacia\n",
+"gato.jpg  perro.jpg\n",
+"docs:\na.txt  b.txt\n\nfotos:\ngato.jpg  perro.jpg\n",
+".:\ndocs  fotos  lista.txt  notas.txt  numeros.txt  registro.log  vacia\n\n./docs:\na.txt  b.txt\n\n./fotos:\ngato.jpg  perro.jpg\n\n./vacia:\n",
+"",
+"ls: cannot access 'nada': No such file or directory\n",
+"notas.txt\n",
+"fotos\n",
+"total 28\ndrwxr-xr-x 2 ana ana 4096 Dec 29 02:54 docs\ndrwxr-xr-x 2 ana ana 4096 Dec 29 02:54 fotos\n-rw-r--r-- 1 ana ana   29 Dec 29 02:54 lista.txt\n-rw-r--r-- 1 ana ana   16 Dec 29 02:54 notas.txt\n-rw-r--r-- 1 ana ana   11 Dec 29 02:54 numeros.txt\n-rw-r--r-- 1 ana ana  105 Dec 29 02:54 registro.log\ndrwxr-xr-x 2 ana ana 4096 Dec 29 02:54 vacia\n",
+"total 40\ndrwxr-xr-x 5 ana ana 4096 Dec 29 02:54 .\ndrwxr-xr-x 3 ana ana 4096 Dec 29 02:54 ..\n-rw-r--r-- 1 ana ana    2 Dec 29 02:54 .oculto\ndrwxr-xr-x 2 ana ana 4096 Dec 29 02:54 docs\ndrwxr-xr-x 2 ana ana 4096 Dec 29 02:54 fotos\n-rw-r--r-- 1 ana ana   29 Dec 29 02:54 lista.txt\n-rw-r--r-- 1 ana ana   16 Dec 29 02:54 notas.txt\n-rw-r--r-- 1 ana ana   11 Dec 29 02:54 numeros.txt\n-rw-r--r-- 1 ana ana  105 Dec 29 02:54 registro.log\ndrwxr-xr-x 2 ana ana 4096 Dec 29 02:54 vacia\n",
+"total 28K\ndrwxr-xr-x 2 ana ana 4.0K Dec 29 02:54 docs\ndrwxr-xr-x 2 ana ana 4.0K Dec 29 02:54 fotos\n-rw-r--r-- 1 ana ana   29 Dec 29 02:54 lista.txt\n-rw-r--r-- 1 ana ana   16 Dec 29 02:54 notas.txt\n-rw-r--r-- 1 ana ana   11 Dec 29 02:54 numeros.txt\n-rw-r--r-- 1 ana ana  105 Dec 29 02:54 registro.log\ndrwxr-xr-x 2 ana ana 4.0K Dec 29 02:54 vacia\n",
+"total 8\n-rw-r--r-- 1 ana ana 5 Dec 29 02:54 gato.jpg\n-rw-r--r-- 1 ana ana 5 Dec 29 02:54 perro.jpg\n",
+"-rw-r--r-- 1 ana ana 16 Dec 29 02:54 notas.txt\n",
+"vacia  registro.log  numeros.txt  notas.txt  lista.txt  fotos  docs\n",
+"lista.txt  notas.txt  numeros.txt\n",
+"ls: invalid option -- 'z'\nTry 'ls --help' for more information.\n",
+"ls: unrecognized option '--foo'\nTry 'ls --help' for more information.\n",
+"notas.txt\n\nfotos:\ngato.jpg  perro.jpg\n",
+"ls: cannot access 'nada': No such file or directory\nfotos:\ngato.jpg  perro.jpg\n",
+".  ..\n",
+"drwxr-xr-x 2 ana ana 4096 Dec 29 02:54 docs\ndrwxr-xr-x 2 ana ana 4096 Dec 29 02:54 fotos\n",
+"gato.jpg\nperro.jpg\n"
+]
+},
+"2bc1b2268ad0010f": {
+"codigos": [
+0,
+1,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"",
+"rmdir: failed to remove 'fotos': Directory not empty\n",
+"",
+""
+]
+},
+"2c1006d38fb73bbd": {
+"codigos": [
+126,
+0,
+0,
+126
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"bash: ./hola.sh: Permission denied\n",
+"Hola\n",
+"",
+"bash: ./hola.sh: Permission denied\n"
+]
+},
+"2d1cc3d46d7c58d7": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {
+"compras.txt": null,
+"lista.txt": null,
+"notas.txt": null,
+"textos/compras.txt": {
+"c": "pan\nleche\n",
+"m": "744",
+"t": "f"
+},
+"textos/lista.txt": null,
+"textos/notas.txt": {
+"c": "regar las plantas\n",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": [
+"",
+""
+]
+},
+"2d2d4f1fdbdfc271": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"contenido.txt": {
+"c": "gato.jpg\nplaya.jpg\n",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": [
+""
+]
+},
+"2d7af137b6780289": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"notas.txt": {
+"c": "hola\n",
+"m": "744",
+"t": "f"
+},
+"pruebas": null,
+"viejo.txt": null
+},
+"salidas": [
+""
+]
+},
+"2e38093f1859e180": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"fotos/gato.jpg": {
+"c": "",
+"m": "644",
+"t": "f"
+},
+"fotos/perro.jpg": {
+"c": "",
+"m": "644",
+"t": "f"
+},
+"fotos/playa.jpg": {
+"c": "",
+"m": "644",
+"t": "f"
+},
+"respaldo/gato.jpg": {
+"c": "",
+"m": "644",
+"t": "f"
+},
+"respaldo/perro.jpg": {
+"c": "",
+"m": "644",
+"t": "f"
+},
+"respaldo/playa.jpg": {
+"c": "",
+"m": "644",
+"t": "f"
+}
+},
+"salidas": [
+""
+]
+},
+"2effc9bfa9456afd": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"6\n"
+]
+},
+"2f43468e5adf8e16": {
+"codigos": [
+126,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"bash: ./hola.sh: Permission denied\n",
+"#!/bin/bash\necho \"Hola\"\n"
+]
+},
+"2f95b4fa5e60b9b2": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {},
+"salidas": []
+},
+"2fcf12900a187d4f": {
+"codigos": [
+1,
+0,
+0,
+0,
+0,
+126,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+1,
+2,
+0,
+1,
+1,
+1,
+1,
+1,
+0,
+0,
+1,
+1,
+0,
+1,
+1,
+0,
+0,
+0,
+1,
+0,
+0,
+0,
+1,
+0,
+0,
+1,
+126,
+0,
+2,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana/privado"
+],
+"estado": {},
+"salidas": [
+"cat: secreto.txt: Permission denied\n",
+"---------- 1 ana ana 12 Dec 29 02:55 secreto.txt\n",
+"",
+"clave: 1234\n",
+"-rw------- 1 ana ana 12 Dec 29 02:55 secreto.txt\n",
+"bash: ./hola.sh: Permission denied\n",
+"",
+"-rwxr-xr-x 1 ana ana 40 Dec 29 02:55 hola.sh\n",
+"Hola desde un script\n",
+"-rw-r-xr-x 1 ana ana 40 Dec 29 02:55 hola.sh\n",
+"-rwxr-xr-x 1 ana ana 40 Dec 29 02:55 hola.sh\n",
+"-rwx------ 1 ana ana 40 Dec 29 02:55 hola.sh\n",
+"-rw-r--r-- 1 ana ana 12 Dec 29 02:55 secreto.txt\n",
+"-rwx---r-- 1 ana ana 40 Dec 29 02:55 hola.sh\n",
+"bash: cd: privado: Permission denied\n",
+"ls: cannot open directory 'privado': Permission denied\n",
+"diario.txt\n",
+"bash: solo.txt: Permission denied\n",
+"chmod: invalid mode: ‘nada’\nTry 'chmod --help' for more information.\n",
+"chmod: missing operand after ‘644’\nTry 'chmod --help' for more information.\n",
+"chmod: cannot access 'nada': No such file or directory\n",
+"chmod: invalid mode: ‘abc’\nTry 'chmod --help' for more information.\n",
+"-rw-r--r-- 1 ana ana 5 Dec 29 02:55 solo.txt\n",
+"-r--r--r-- 1 ana ana 5 Dec 29 02:55 solo.txt\n",
+"bash: s2.txt: Permission denied\n",
+"cat: s2.txt: Permission denied\n",
+"hola\n",
+"touch: cannot touch 'p2/x': Permission denied\n",
+"mkdir: cannot create directory ‘p2/y’: Permission denied\n",
+"x\n",
+"d--------- 2 ana ana 4096 Dec 29 02:55 privado\n",
+"drwxr-x--- 2 ana ana 4096 Dec 29 02:55 privado\n",
+"bash: solo.txt: Permission denied\n",
+"-rwx--xr-- 1 ana ana 40 Dec 29 02:55 hola.sh\n",
+"-------rwx 1 ana ana 40 Dec 29 02:55 hola.sh\n",
+"-rw-r--r-- 1 ana ana 40 Dec 29 02:55 hola.sh\n-rw-r--r-- 1 ana ana  5 Dec 29 02:55 solo.txt\n",
+"chmod: missing operand\nTry 'chmod --help' for more information.\n",
+"total 24\n-rw-r--r-- 1 ana ana   40 Dec 29 02:55 hola.sh\ndrwx------ 2 ana ana 4096 Dec 29 02:55 p2\ndrwxr-x--- 2 ana ana 4096 Dec 29 02:55 privado\n-r-------- 1 ana ana    5 Dec 29 02:55 s2.txt\n-rw-r--r-- 1 ana ana   12 Dec 29 02:55 secreto.txt\n-rw-r--r-- 1 ana ana    5 Dec 29 02:55 solo.txt\n",
+"-rw-r--r-- 1 ana ana 12 Dec 29 02:55 copia.txt\n",
+"cp: cannot open 'copia.txt' for reading: Permission denied\n",
+"/bin/bash: ./hola.sh: Permission denied\n",
+"Hola desde un script\n",
+"ls: cannot open directory 'privado': Permission denied\n",
+"/home/ana/privado\n"
+]
+},
+"2ff44a3b29fc500b": {
+"codigos": [
+0,
+0,
+0,
+1,
+1,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+127,
+127,
+127,
+0,
+127,
+0,
+0,
+0,
+127,
+126,
+126,
+127,
+126,
+0,
+0,
+2,
+2,
+2,
+2,
+2,
+2,
+1,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana/fotos",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"ana\n",
+"ana\n",
+"/usr/bin/ls\n",
+"",
+"",
+"",
+"notas.txt\n",
+"1\n2\n3\n",
+"2\n3\n4\n",
+"huevo\nleche\npan\n",
+"hola\n",
+"a\nb\n",
+"bash: foo: command not found\n",
+"bash: ls-l: command not found\n",
+"bash: Ls: command not found\n",
+"/home/ana\n",
+"bash: PWD: command not found\n",
+"/home/ana\n",
+"/home/ana/fotos\n/home/ana\n",
+"0\n",
+"bash: notas.txt: command not found\n",
+"bash: ./notas.txt: Permission denied\n",
+"bash: /home/ana/notas.txt: Permission denied\n",
+"bash: fotos: command not found\n",
+"bash: ./fotos: Is a directory\n",
+"      1       1       5\n",
+"docs  fotos  lista.txt  notas.txt  numeros.txt  registro.log  vacia\n/home/ana\n",
+"bash: syntax error near unexpected token `;'\n",
+"bash: syntax error: unexpected end of file\n",
+"bash: syntax error near unexpected token `|'\n",
+"bash: syntax error near unexpected token `a'\n",
+"bash: syntax error: unexpected end of file\n",
+"bash: syntax error near unexpected token `;'\n",
+"whoami: extra operand ‘ana’\nTry 'whoami --help' for more information.\n",
+"/home/ana\n",
+"1\n"
+]
+},
+"304ca0df8b3bd511": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"hola.sh": {
+"c": "#!/bin/bash\necho \"Hola\"\n",
+"m": "755",
+"t": "f"
+}
+},
+"salidas": [
+"Hola\n"
+]
+},
+"314be24c52ed34a8": {
+"codigos": [
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana/proyectos",
+"/home/ana/proyectos"
+],
+"estado": {},
+"salidas": [
+"",
+"",
+"/home/ana/proyectos\n"
+]
+},
+"31923e0e5c779480": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"",
+"Mi color es azul\n"
+]
+},
+"31c46d80e297ffee": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"Estoy en\n"
+]
+},
+"31e88c9c2b408bbc": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {
+"tareas.txt": {
+"c": "lavar ropa\n",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": [
+"total 16\n-rw------- 1 ana ana   15 Dec 29 03:07 diario.txt\ndrwxr-xr-x 2 ana ana 4096 Dec 29 03:07 fotos\n-rwxr--r-- 1 ana ana   22 Dec 29 03:07 respaldo.sh\n-rwxrwxrwx 1 ana ana   11 Dec 29 03:07 tareas.txt\n",
+""
+]
+},
+"32a797cfd7d0d464": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {},
+"salidas": []
+},
+"32cd7e549b84f9df": {
+"codigos": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"",
+"foto1.jpg  foto2.jpg  foto3.jpg  notas.txt\n",
+"",
+"docs  src\n",
+"a b c 1 2 3 4 5 5 4 3 2 1 a b c d e abd acd x xy a b c a1 a2 b1 b2 {} {a} {a..} {a,b} {1..3} ana x\n",
+"",
+"foto1.jpg  foto2.jpg  foto3.jpg  notas.txt  notas.txt.bak  proyecto\n",
+"1\n2\n3\n",
+"3\n",
+"notas.txt  notas.txt.bak  proyecto\n"
+]
+},
+"330bc796454ddab8": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"./servidor/registro.log\n"
+]
+},
+"3390173267f57cfb": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {
+"saluda.sh": {
+"c": "echo Hola $1\n",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": [
+"",
+"Hola Luis\n"
+]
+},
+"33e18b94ba082603": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"ahorros.txt": {
+"c": "meta: 5000\n",
+"m": "600",
+"t": "f"
+}
+},
+"salidas": [
+""
+]
+},
+"3402724579e160ec": {
+"codigos": [
+2,
+2,
+2,
+2,
+2,
+0,
+2,
+2,
+1,
+0,
+0,
+2,
+0,
+2,
+2,
+0,
+0,
+0,
+0,
+0,
+0,
+2,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"grep: Unmatched ( or \\(\n",
+"grep: Unmatched ( or \\(\n",
+"grep: Invalid regular expression\n",
+"grep: Unmatched [, [^, [:, [., or [=\n",
+"grep: Invalid regular expression\n",
+"a)\n",
+"grep: Unmatched ) or \\)\n",
+"grep: Unmatched ( or \\(\n",
+"",
+"grep: warning: * at start of expression\na\n*a\na)\n(a\naa\nab\n",
+"*a\n",
+"grep: Unmatched \\{\n",
+"a\n*a\na)\n(a\n[\n+\naa\nab\n",
+"grep: Unmatched [, [^, [:, [., or [=\n",
+"grep: Invalid range end\n",
+"grep: warning: + at start of expression\na\n*a\na)\n(a\n[\n+\naa\nab\n",
+"a\n*a\na)\n(a\n[\n+\naa\nab\n",
+"a\n*a\na)\n(a\naa\nab\n",
+"(a\n",
+"a)\n",
+"a\n*a\na)\n(a\n[\n+\naa\nab\n",
+"grep: Unmatched [, [^, [:, [., or [=\n",
+"a\n*a\na)\n(a\naa\nab\n",
+"8\n"
+]
+},
+"3434c43f47c99916": {
+"codigos": [
+0,
+1
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"gato\ngato\nperro\nperro\nperro\n",
+"uniq: invalid option -- 'r'\nTry 'uniq --help' for more information.\n"
+]
+},
+"3446f431f9265c08": {
+"codigos": [
+2
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"ls: cannot access '*.txt': No such file or directory\n"
+]
+},
+"34beeaacb80f8306": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"fotos": null,
+"mis": null,
+"mis fotos": {
+"c": null,
+"m": "755",
+"t": "d"
+}
+},
+"salidas": [
+""
+]
+},
+"34ca3a5a94466f19": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {
+"borrador.txt": null,
+"entregas/final.txt": {
+"c": "Mi tarea\n",
+"m": "744",
+"t": "f"
+},
+"final.txt": {
+"c": "Mi tarea\n",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": [
+"",
+""
+]
+},
+"3582db2ceda7323e": {
+"codigos": [
+1,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"cat: nota.txt: Permission denied\n",
+"---------- 1 ana ana 5 Dec 29 03:07 nota.txt\n"
+]
+},
+"358541d8f61a0f5a": {
+"codigos": [
+0,
+1
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"INFO inicio\nERROR disco lleno\nINFO respaldo\nERROR sin red\n",
+"bash: wc: No such file or directory\n"
+]
+},
+"36532e08df4555c6": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {
+"privado": {
+"c": null,
+"m": "700",
+"t": "d"
+}
+},
+"salidas": [
+"",
+"total 20\n-rw------- 1 ana ana   15 Dec 29 03:07 diario.txt\ndrwxr-xr-x 2 ana ana 4096 Dec 29 03:07 fotos\ndrwx------ 2 ana ana 4096 Dec 29 03:07 privado\n-rwxr--r-- 1 ana ana   22 Dec 29 03:07 respaldo.sh\n-rw-r--r-- 1 ana ana   11 Dec 29 03:07 tareas.txt\n"
+]
+},
+"36eee06547888a97": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"hola.sh": {
+"c": "#!/bin/bash\necho \"Hola\"\n",
+"m": "755",
+"t": "f"
+}
+},
+"salidas": [
+"Hola\n"
+]
+},
+"37778fed2784a390": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana/servidor",
+"cwds": [
+"/home/ana/servidor"
+],
+"estado": {},
+"salidas": [
+"01:17 INFO reintento\n01:18 ERROR respaldo fallido\n01:19 ERROR servidor detenido\n"
+]
+},
+"37f6bd866a6a526d": {
+"codigos": [
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"pan\nleche\ncafe\n",
+"",
+""
+]
+},
+"390bc1932440a44d": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"proyecto/plan.txt": {
+"c": "espacio\nprogramas\nrespaldo\n",
+"m": "744",
+"t": "f"
+},
+"prueba/proyecto/plan.txt": null
+},
+"salidas": []
+},
+"3981c5fafe454e1f": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {
+"lunes/plan.txt": {
+"c": "Plan de lunes\n",
+"m": "644",
+"t": "f"
+},
+"martes/plan.txt": {
+"c": "Plan de martes\n",
+"m": "644",
+"t": "f"
+}
+},
+"salidas": [
+"Carpeta lunes lista\n",
+"Carpeta martes lista\n"
+]
+},
+"39ae8d81d80b03b8": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"privado": {
+"c": null,
+"m": "755",
+"t": "d"
+}
+},
+"salidas": []
+},
+"39ce5e52ee16bc69": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"foto.jpg  lista.txt  notas.txt\n",
+"foto.jpg\nlista.txt\nnotas.txt\n"
+]
+},
+"39e820cf7cdb86ec": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"hola.sh": null
+},
+"salidas": []
+},
+"3b15601ce9e6c48d": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {},
+"salidas": []
+},
+"3b1e1efe9f80b965": {
+"codigos": [
+1
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"todo.txt": {
+"c": "hola\ncat: nada: No such file or directory\n",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": [
+""
+]
+},
+"3c325fc1252dd615": {
+"codigos": [
+1
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"rm: cannot remove 'fotos': Is a directory\n"
+]
+},
+"3cba27dd5a8e71c8": {
+"codigos": [
+0,
+2
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"fotos  notas.txt\n",
+"ls: cannot access 'all': No such file or directory\n"
+]
+},
+"3ccfa0fd99ef7a6d": {
+"codigos": [
+0,
+0,
+0,
+0,
+1,
+0,
+0,
+0,
+0,
+0,
+1,
+1,
+1,
+1,
+0,
+0,
+1,
+1,
+1,
+0,
+0,
+0,
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"",
+"pan\nleche\nhuevo\n",
+"",
+"gato.jpg  notas.txt  perro.jpg\n",
+"cp: -r not specified; omitting directory 'fotos'\n",
+"",
+"gato.jpg  notas.txt  perro.jpg\n",
+"",
+"a.txt  b.txt  fotos\n",
+"gato.jpg  notas.txt  perro.jpg\n",
+"cp: cannot stat 'nada': No such file or directory\n",
+"cp: missing destination file operand after 'notas.txt'\nTry 'cp --help' for more information.\n",
+"cp: missing file operand\nTry 'cp --help' for more information.\n",
+"cp: target 'nada': No such file or directory\n",
+"",
+"a.txt  b.txt  fotos  lista.txt  notas.txt\n",
+"cp: 'notas.txt' and 'notas.txt' are the same file\n",
+"cp: cannot copy a directory, 'fotos', into itself, 'fotos/dentro'\n",
+"cp: cannot create regular file 'nada/x': No such file or directory\n",
+"",
+"pan\nleche\npan\ncafe\nleche\npan\n",
+"",
+"copia.txt  fotos     lista.txt  numeros.txt  registro.log\ndocs       gato.jpg  notas.txt  otra         vacia\n",
+"",
+"dentro  gato.jpg  notas.txt  perro.jpg  vacia\n"
+]
+},
+"3cf00023c8b7eb4f": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+""
+]
+},
+"3cf31ef610325f4c": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {
+"borrador.txt": null,
+"final.txt": {
+"c": "Mi tarea\n",
+"m": "644",
+"t": "f"
+},
+"viejos/borrador.txt": {
+"c": "Mi tarea\n",
+"m": "644",
+"t": "f"
+}
+},
+"salidas": [
+"",
+""
+]
+},
+"3cf3a84950e49f93": {
+"codigos": [
+1,
+0
+],
+"cwd0": "/home/ana/fotos/viajes",
+"cwds": [
+"/home/ana/fotos/viajes",
+"/home/ana/fotos/viajes"
+],
+"estado": {},
+"salidas": [
+"bash: cd: ./musica: No such file or directory\n",
+"/home/ana/fotos/viajes\n"
+]
+},
+"3d899f7c7ab2d962": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"diario.txt": {
+"c": "querido diario\n",
+"m": "644",
+"t": "f"
+}
+},
+"salidas": []
+},
+"3e0a586c2e87dca7": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {},
+"salidas": []
+},
+"3e3e92fd1399dcc7": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"fotos/gato.jpg": {
+"c": "",
+"m": "744",
+"t": "f"
+},
+"fotos/perro.jpg": {
+"c": "",
+"m": "744",
+"t": "f"
+},
+"respaldo/gato.jpg": {
+"c": "",
+"m": "744",
+"t": "f"
+},
+"respaldo/perro.jpg": {
+"c": "",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": [
+""
+]
+},
+"3ec14c3c36f60535": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"lunes/plan.txt": null,
+"martes/plan.txt": null
+},
+"salidas": []
+},
+"3ee9f6798615ab7c": {
+"codigos": [
+1,
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"cat: nada: No such file or directory\n",
+"1\n",
+"",
+"0\n"
+]
+},
+"3f06be143385bcc4": {
+"codigos": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"5 niño.txt\n",
+"4 niño.txt\n",
+"4 5 niño.txt\n",
+" 1  4 niño.txt\n 2 19 a.txt\n 3 23 total\n",
+"13 a.txt\n",
+" 2  4 19 22 13 a.txt\n",
+"4\n",
+"5\n",
+" 1  1  5 niño.txt\n 2  4 22 a.txt\n 3  5 27 total\n"
+]
+},
+"3f1c28fcf820228e": {
+"codigos": [
+0,
+0,
+0,
+0,
+0,
+0,
+1,
+0,
+1,
+0,
+0,
+0,
+1,
+0,
+0,
+1,
+1,
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"./fotos/perro.jpg\n./fotos/gato.jpg\n",
+"./notas.txt\n",
+"fotos\nfotos/perro.jpg\nfotos/gato.jpg\n",
+".\n./fotos\n./vacia\n./docs\n",
+"./registro.log\n",
+"./notas.txt\n",
+"find: ‘nada’: No such file or directory\n",
+"./fotos/perro.jpg\n./fotos/gato.jpg\n",
+"find: paths must precede expression: `notas.txt'\nfind: possible unquoted pattern after predicate `-name'?\n",
+"docs/a.txt\n",
+"./notas.txt\n./registro.log\n./lista.txt\n./numeros.txt\n./.oculto\n",
+"/home/ana/fotos/gato.jpg\n",
+"find: unknown predicate `-foo'\n",
+".\n./notas.txt\n./fotos\n./fotos/perro.jpg\n./fotos/gato.jpg\n./registro.log\n./lista.txt\n./numeros.txt\n./.oculto\n./vacia\n./docs\n./docs/a.txt\n./docs/b.txt\n",
+"docs/a.txt\ndocs/b.txt\nfotos/perro.jpg\nfotos/gato.jpg\n",
+"find: missing argument to `-name'\n",
+"find: Unknown argument to -type: x\n",
+"/home/ana/fotos/perro.jpg\n/home/ana/fotos/gato.jpg\n",
+".\n./fotos\n./vacia\n./docs\n",
+".\n./.oculto\n"
+]
+},
+"3fc09bf23b022d07": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"echo": null,
+"musica": null,
+"videos": null,
+"y": null
+},
+"salidas": []
+},
+"40180218780fcf73": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"prepara.sh": null
+},
+"salidas": []
+},
+"40b740a3d62f754e": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"cd": null,
+"touch": null,
+"viajes/2024/playa": {
+"c": null,
+"m": "755",
+"t": "d"
+}
+},
+"salidas": [
+""
+]
+},
+"40c173398d4e41d8": {
+"codigos": [
+0,
+2
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"08:00 inicio\n08:05 entra ana\n08:09 copia lista\n08:12 falla la red\n",
+"ls: cannot access '2': No such file or directory\n-rw-r--r-- 1 999 999 66 Dec 29 03:05 registro.log\n"
+]
+},
+"41804eb7709c941e": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {},
+"salidas": []
+},
+"42cd3afa066cd011": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"#!/bin/bash\n# mi primer script\necho \"Hola\"\necho \"Soy un script\"\n",
+"Hola\nSoy un script\n"
+]
+},
+"4312dd22b6e5ae61": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"errores.txt": null
+},
+"salidas": []
+},
+"434d09d695195c83": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"plan.sh": {
+"c": "echo plan\n",
+"m": "764",
+"t": "f"
+}
+},
+"salidas": [
+""
+]
+},
+"4369f66276319b61": {
+"codigos": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+1,
+1,
+1,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+1,
+0,
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana/fotos",
+"/home/ana/fotos",
+"/home/ana",
+"/home/ana",
+"/home/ana/fotos",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana/docs",
+"/home/ana/docs",
+"/home/ana/fotos",
+"/home/ana/fotos",
+"/home/ana/docs",
+"/home/ana/docs",
+"/home/ana/docs",
+"/home/ana/docs",
+"/home",
+"/home",
+"/home/ana/docs",
+"/home/ana",
+"/home/ana",
+"/home/ana/docs",
+"/home/ana/docs",
+"/home/ana",
+"/home/ana/docs"
+],
+"estado": {},
+"salidas": [
+"",
+"/home/ana/fotos\n",
+"",
+"/home/ana\n",
+"/home/ana/fotos\n",
+"",
+"/home/ana\n",
+"bash: cd: nada: No such file or directory\n",
+"bash: cd: notas.txt: Not a directory\n",
+"bash: cd: too many arguments\n",
+"",
+"/home/ana/docs\n",
+"",
+"/home/ana/fotos\n",
+"",
+"/home/ana/docs\n",
+"",
+"/home/ana/docs\n",
+"",
+"/home\n",
+"/home/ana/docs\n",
+"",
+"bash: cd: nada/..: No such file or directory\n",
+"",
+"/home/ana/docs\n",
+"/home/ana\n",
+"/home/ana/docs\n"
+]
+},
+"43b389a73de8aa71": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"prepara.sh": {
+"c": "#!/bin/bash\n# prepara la carpeta de trabajo\nmkdir trabajo\ntouch trabajo/plan.txt\necho \"Carpeta lista\"\n",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": []
+},
+"44703ce158af0cac": {
+"codigos": [
+0,
+0,
+1,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"",
+"",
+"mkdir: cannot create directory ‘fotos’: File exists\n",
+""
+]
+},
+"447fdebddc1496b5": {
+"codigos": [
+2
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"ls: cannot access 'factura.pdf': No such file or directory\n"
+]
+},
+"44c2587669c76504": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"      3 luis\n"
+]
+},
+"45f4a04e0c468cef": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"Vuelta 1\nVuelta 2\nVuelta 3\nFin\n"
+]
+},
+"460903304786b456": {
+"codigos": [
+1,
+1,
+1,
+0,
+0,
+0,
+64,
+0,
+0,
+0,
+0,
+0,
+2,
+0,
+2,
+0,
+0,
+0,
+0,
+0,
+1,
+0,
+1,
+0,
+0,
+1,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"mv: target 'c': Not a directory\n",
+"cp: target 'c': Not a directory\n",
+"mv: target 'nada': No such file or directory\n",
+"a  b  c  docs  notas.txt  vacia\n",
+"",
+"docs/\ndocs/x.txt\ndocs/y.txt\n",
+"tar: unrecognized option '--foo'\nTry 'tar --help' or 'tar --usage' for more information.\n",
+"64\n",
+"",
+"docs\n",
+"x.txt  y.txt\n",
+"",
+"\ngzip: stdin: not in gzip format\ntar: Child returned status 1\ntar: Error is not recoverable: exiting now\n",
+"2\n",
+"\ngzip: stdin: not in gzip format\ntar: Child returned status 1\ntar: Error is not recoverable: exiting now\n",
+"docs/\ndocs/x.txt\ndocs/y.txt\n",
+"",
+"docs/\ndocs/x.txt\ndocs/y.txt\n",
+"",
+"docs/\ndocs/x.txt\ndocs/y.txt\n",
+"df: nada: No such file or directory\n",
+"1\n",
+"id: ‘nadie’: no such user\n",
+"1\n",
+"uid=0(root) gid=0(root) groups=0(root)\n",
+"id: cannot print only names or real IDs in default format\n",
+"ls (GNU coreutils) 9.4\n",
+"cp (GNU coreutils) 9.4\n",
+"grep (GNU grep) 3.11\n",
+"find (GNU findutils) 4.9.0\n",
+"tar (GNU tar) 1.35\n",
+"sort (GNU coreutils) 9.4\n",
+"GNU bash, version 5.2.21(1)-release (x86_64-pc-linux-gnu)\n",
+"a  b  c  docs  notas.txt  p.tar  q.tgz  r.tgz  vacia  x.tar\n",
+"x.txt  y.txt\n",
+"\u001b[0m\u001b[01;34mdocs\u001b[0m\n",
+"a  b  c  docs  notas.txt  p.tar  q.tgz  r.tgz  vacia  x.tar\n",
+"x.txt  y.txt\n",
+".  ..  docs\n"
+]
+},
+"46c2443f9a059ffa": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+".  ..  .oculta.jpg  sol.jpg\n"
+]
+},
+"46cf7721299ec5bf": {
+"codigos": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+2,
+0,
+2,
+0,
+2,
+0,
+0,
+2,
+0,
+2,
+0,
+0,
+0,
+0,
+1,
+1,
+0,
+0,
+0,
+0,
+0,
+0,
+1,
+0,
+1,
+0,
+0,
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"",
+"pan\n",
+"",
+"pan\nleche\n",
+"",
+"cafe\n",
+"",
+"docs\nfotos\nl.txt\nlista.txt\nlista2.txt\nnotas.txt\nnumeros.txt\nregistro.log\nvacia\n",
+"ls: cannot access 'nada': No such file or directory\n",
+"",
+"",
+"ls: cannot access 'nada': No such file or directory\n",
+"",
+"notas.txt\n",
+"ls: cannot access 'nada': No such file or directory\n",
+"",
+"ls: cannot access 'nada': No such file or directory\nnotas.txt\n",
+"",
+"2\n",
+"3\n",
+"",
+"cafe\nleche\nleche\npan\npan\npan\n",
+"bash: fotos: Is a directory\n",
+"bash: nada/x: No such file or directory\n",
+"",
+"",
+"",
+"-rw-r--r-- 1 ana ana 0 Dec 29 02:55 vacio.txt\n",
+"ls: cannot access 'nada': No such file or directory\n",
+"uno\ndos\n",
+"bash: nada: No such file or directory\n",
+"",
+"cat: lista.txt: input file is output file\n",
+"6 lista.txt\n",
+"a\n",
+"fin\n",
+"gato.jpg\nlista.txt\nperro.jpg\n",
+"hola\n"
+]
+},
+"4700697ea42e93af": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"secreto.txt": {
+"c": "el regalo es una bici\n",
+"m": "000",
+"t": "f"
+}
+},
+"salidas": []
+},
+"49c823fec6fbe565": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"comprar pan\nllamar a luis\nhacer empanadas\n",
+"comprar pan\nhacer empanadas\n"
+]
+},
+"4acb106826ed4252": {
+"codigos": [
+0,
+0,
+127,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"Hola, Luis\n",
+"Hola, \n",
+"bash: Luis: No such file or directory\n",
+"Hola, Luis\n"
+]
+},
+"4ad993f4fa1beeb8": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"a.tmp  b.tmp  notas.txt\n",
+"rm a.tmp b.tmp notas.txt .tmp\n"
+]
+},
+"4c007991f6c65f87": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"gastos.txt": null
+},
+"salidas": []
+},
+"4d1932afb76353b8": {
+"codigos": [
+0,
+1
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"gato\ngato\nperro\nperro\nperro\n",
+"uniq: invalid option -- 'n'\nTry 'uniq --help' for more information.\n"
+]
+},
+"4d240f9c33d2cf4b": {
+"codigos": [
+0,
+1,
+1
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"INFO inicio\nERROR disco lleno\nError de red\n",
+"",
+""
+]
+},
+"4d88a891ed3ed878": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"INFO inicio\nERROR disco lleno\nINFO copia lista\nAVISO poca memoria\n",
+"ERROR disco lleno\nAVISO poca memoria\n"
+]
+},
+"4de845a75fde80fd": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"2\n"
+]
+},
+"4e442e351a620137": {
+"codigos": [
+1,
+0
+],
+"cwd0": "/home/ana/fotos/viajes",
+"cwds": [
+"/home/ana/fotos/viajes",
+"/home/ana/fotos/viajes"
+],
+"estado": {},
+"salidas": [
+"bash: cd: ../musica: No such file or directory\n",
+"/home/ana/fotos/viajes\n"
+]
+},
+"4e542a513d3a748d": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"notas/martes.txt:cita con el dentista\n"
+]
+},
+"4e78c2fd4011dde3": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"cafe\n",
+"pan\nleche\n"
+]
+},
+"4f7bf8252a067ee6": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"errores.txt": {
+"c": "ERROR proyector sin cable\nERROR falta cafe\n",
+"m": "644",
+"t": "f"
+}
+},
+"salidas": [
+"listo\n"
+]
+},
+"50957c2af042a29d": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"viajes": {
+"c": null,
+"m": "755",
+"t": "d"
+},
+"viajes/plan.txt": {
+"c": "",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": [
+""
+]
+},
+"512aca250f834c6b": {
+"codigos": [
+127
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"bash: mkdri: command not found\n"
+]
+},
+"512ebf123e63794f": {
+"codigos": [
+0,
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"a.txt  b.txt  fotos\n",
+"",
+"",
+"b.txt\n"
+]
+},
+"5174638e89da5bd6": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"",
+"gato.jpg  perro.jpg\n"
+]
+},
+"53d87747f372af75": {
+"codigos": [
+1
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"viejo": {
+"c": null,
+"m": "755",
+"t": "d"
+}
+},
+"salidas": [
+"rm: cannot remove 'viejo': Is a directory\n"
+]
+},
+"53db437c603621ca": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"./fotos/PLAYA.JPG\n"
+]
+},
+"549a47f2f02480f2": {
+"codigos": [
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana/respaldo",
+"/home/ana/respaldo"
+],
+"estado": {
+"respaldo/tareas/lista.txt": {
+"c": "pan\nleche\n",
+"m": "744",
+"t": "f"
+},
+"tareas/lista.txt": {
+"c": "pan\nleche\n",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": [
+"",
+"",
+""
+]
+},
+"54d86dfeb992cf15": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {},
+"salidas": []
+},
+"55076ed95f6ccb93": {
+"codigos": [
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"docs  fotos\n",
+"notas.txt\n",
+"./docs/notas.txt\n"
+]
+},
+"55258aeb1f26d580": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"fotos/gato.jpg": {
+"c": "",
+"m": "744",
+"t": "f"
+},
+"fotos/perro.jpg": {
+"c": "",
+"m": "744",
+"t": "f"
+},
+"respaldo/gato.jpg": {
+"c": "",
+"m": "744",
+"t": "f"
+},
+"respaldo/perro.jpg": {
+"c": "",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": [
+""
+]
+},
+"558ca0edbd671fb3": {
+"codigos": [
+1,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"rm: cannot remove 'viejo': Is a directory\n",
+"notas.txt  viejo\n"
+]
+},
+"56660c839b8ba77d": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {},
+"salidas": []
+},
+"5673af4bac157ea2": {
+"codigos": [
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"",
+"",
+"copia.txt  lista.txt\n"
+]
+},
+"56b7ac8113c1035d": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"quien.txt": {
+"c": "Soy ana\n",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": [
+""
+]
+},
+"5723bcd3e948cefa": {
+"codigos": [
+0,
+1,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"",
+"bash: cd: proyectos: Not a directory\n",
+"/home/ana\n"
+]
+},
+"57dc711b635fe8cf": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {},
+"salidas": []
+},
+"57e3d2150b2f621e": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {},
+"salidas": []
+},
+"58e2c0110338b31e": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"",
+"-rw-r----- 1 ana ana 5 Dec 29 03:07 nota.txt\n"
+]
+},
+"593a2251ca89f5c1": {
+"codigos": [
+0,
+0,
+0,
+0,
+1,
+1,
+1,
+1,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"0 1 1 2\n",
+"1 2\n",
+"5 5\n",
+"16 1024\n",
+"bash: 1.5+1: syntax error: invalid arithmetic operator (error token is \".5+1\")\n",
+"bash: 08: value too great for base (error token is \"08\")\n",
+"bash: 2**-1: exponent less than 0 (error token is \"1\")\n",
+"bash: 1/0: division by 0 (error token is \"0\")\n",
+"8 3 -3 1\n"
+]
+},
+"598504ba42afb2d9": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"Estoy en (pwd)\n"
+]
+},
+"59ade853d1d31d90": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"diario.txt": {
+"c": "querido diario\n",
+"m": "600",
+"t": "f"
+}
+},
+"salidas": [
+""
+]
+},
+"59d9f76d13661f68": {
+"codigos": [
+1,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"cp: -r not specified; omitting directory 'fotos'\n",
+"gato.jpg  notas.txt  perro.jpg\n"
+]
+},
+"5a530d6d9cf8f3f1": {
+"codigos": [
+0,
+0,
+2,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"",
+"",
+"tar: Cowardly refusing to create an empty archive\nTry 'tar --help' or 'tar --usage' for more information.\n",
+"respaldo.tar.gz\n"
+]
+},
+"5a93bd58a4b099a7": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"quien.txt": {
+"c": "Soy ana\n",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": [
+""
+]
+},
+"5ad036f70a0ded77": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"fotos": null,
+"mis": null,
+"mis fotos": null
+},
+"salidas": []
+},
+"5b10e393b6864a0a": {
+"codigos": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+2,
+2,
+2,
+2,
+2,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+2,
+0,
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana/d",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"",
+"docs  fotos  lista.txt  notas.txt  numeros.txt  r.tar.gz  registro.log  vacia\n",
+"fotos/\nfotos/perro.jpg\nfotos/gato.jpg\n",
+".:\nfotos\n\n./fotos:\ngato.jpg  perro.jpg\n",
+"",
+"docs/\ndocs/a.txt\ndocs/b.txt\n",
+"fotos/\nfotos/perro.jpg\nfotos/gato.jpg\n",
+"tar (child): nada.tar.gz: Cannot open: No such file or directory\ntar (child): Error is not recoverable: exiting now\ntar: Child returned status 2\ntar: Error is not recoverable: exiting now\n",
+"tar: nada: Cannot stat: No such file or directory\ntar: Exiting with failure status due to previous errors\n",
+"tar: You must specify one of the '-Acdtrux', '--delete' or '--test-label' options\nTry 'tar --help' or 'tar --usage' for more information.\n",
+"\ngzip: stdin: not in gzip format\ntar: Child returned status 1\ntar: Error is not recoverable: exiting now\n",
+"tar: Cowardly refusing to create an empty archive\nTry 'tar --help' or 'tar --usage' for more information.\n",
+"3\n",
+"fotos/\nfotos/perro.jpg\nfotos/gato.jpg\n",
+"fotos\n",
+"gato.jpg  perro.jpg\n",
+"",
+"notas.txt\nlista.txt\n",
+"pan\nleche\nhuevo\n",
+"fotos/\nfotos/perro.jpg\nfotos/gato.jpg\n",
+"vacia/\nvacia/fotos/\nvacia/fotos/perro.jpg\nvacia/fotos/gato.jpg\n",
+"tar: nada: Cannot open: No such file or directory\ntar: Error is not recoverable: exiting now\n",
+"tar: Removing leading `../' from member names\n",
+"docs/\ndocs/a.txt\ndocs/b.txt\n",
+".  ..  docs\n",
+"tar: Removing leading `/' from member names\nhome/ana/lab/home/ana/vacia/\nhome/ana/lab/home/ana/vacia/fotos/\nhome/ana/lab/home/ana/vacia/fotos/perro.jpg\nhome/ana/lab/home/ana/vacia/fotos/gato.jpg\n"
+]
+},
+"5b35181a0b3123ed": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {
+"prepara.sh": {
+"c": "#!/bin/bash\nmkdir trabajo\n",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": [
+"",
+""
+]
+},
+"5b4a19fec501f6aa": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"./cocina/postres/receta.txt\n"
+]
+},
+"5c4faa95d35add3f": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"Estoy en /home/ana\n"
+]
+},
+"5cb65798855e6b1c": {
+"codigos": [
+1
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"todo.txt": {
+"c": "hola\ncat: nada: No such file or directory\n",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": [
+""
+]
+},
+"5d6cfc9debd1a5fe": {
+"codigos": [
+0,
+1
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"",
+"bash: cd: fotos: Permission denied\n"
+]
+},
+"5d80d11609e36cdc": {
+"codigos": [
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana/recetas.txt",
+"/home/ana/recetas.txt"
+],
+"estado": {},
+"salidas": [
+"",
+"",
+"/home/ana/recetas.txt\n"
+]
+},
+"5e52b058c1b3ee13": {
+"codigos": [
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"",
+"notas.txt\n",
+".  ..  .clave  notas.txt\n"
+]
+},
+"5e66a22988335a39": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"rm a.tmp b.tmp notas.txt .tmp\n"
+]
+},
+"5e9de373897c45e0": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {
+"secreto.txt": {
+"c": "el regalo es una bici\n",
+"m": "700",
+"t": "f"
+}
+},
+"salidas": [
+"",
+"el regalo es una bici\n"
+]
+},
+"5ef10fc8cf1d1055": {
+"codigos": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"si\n",
+"si\n",
+"a\nb\n",
+"gato.jpg\n",
+"/home/ana\n",
+"1\n",
+"hola\n",
+"hola\n",
+"ANA ana def\n",
+"2 a     b\n",
+"hola\n",
+"si\n",
+"2\n",
+"0\n1\n",
+"hola\n",
+"1\n",
+"ls is /usr/bin/ls\ncd is a shell builtin\n",
+"UNO\nDOS\n"
+]
+},
+"5f27a4666ac6da66": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"saludo.txt": null
+},
+"salidas": []
+},
+"5f516e295fefacf6": {
+"codigos": [
+0,
+0,
+0,
+0,
+0,
+1,
+1,
+1,
+1,
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana/a/b",
+"/home/ana/a/b",
+"/home/ana/a/b",
+"/home/ana/a/b",
+"/home/ana/a/b",
+"/home/ana/a/b",
+"/home/ana/a/b",
+"/home/ana/a/b",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"",
+"",
+"",
+"/home/ana/a/b\n",
+"",
+"touch: cannot touch 'x': No such file or directory\n",
+"mkdir: cannot create directory ‘y’: No such file or directory\n",
+"bash: z: No such file or directory\n",
+"cat: z: No such file or directory\n",
+"",
+"/home/ana\n",
+"/home/ana/t\n/home/ana\n"
+]
+},
+"5f652cfc2a62253a": {
+"codigos": [
+0,
+0,
+127,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"1\n",
+"cafe\nleche\n",
+"bash: copia.txt: command not found\n",
+"1\n"
+]
+},
+"5fbb96ad84ec6bd6": {
+"codigos": [
+1,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"cp: cannot create regular file 'lunes.txt/respaldo': No such file or directory\n",
+""
+]
+},
+"618c1c277560b43b": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"ana\n"
+]
+},
+"61c3b4de3e6896fb": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"#!/bin/bash\necho \"Hola, $1\"\n",
+"Hola, Ana\n"
+]
+},
+"61ff45d7ff4394b4": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"notas/martes.txt:cita con el dentista\n"
+]
+},
+"62230e7530bd99fc": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"reporte.txt": {
+"c": "Reporte del taller\n",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": []
+},
+"62487f50751f6f36": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"respaldo.sh": {
+"c": "echo \"Respaldo listo\"\n",
+"m": "644",
+"t": "f"
+}
+},
+"salidas": []
+},
+"63893d6dee812e2d": {
+"codigos": [
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"lista.txt\n",
+"",
+"tareas/\ntareas/lista.txt\n"
+]
+},
+"644ef6e53ee7265a": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {
+"recetas/postres": {
+"c": null,
+"m": "755",
+"t": "d"
+},
+"recetas/postres/flan.txt": {
+"c": "",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": [
+"",
+""
+]
+},
+"65134d672911475e": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"total 0\n-rw-r--r-- 1 ana ana 0 Dec 29 03:07 gato.jpg\n"
+]
+},
+"6552263e984e6b32": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"INFO inicio\nERROR disco lleno\nINFO copia lista\nAVISO poca memoria\n",
+"1:INFO inicio\n3:INFO copia lista\n"
+]
+},
+"65fd21a6cbcc3e3d": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"notas.txt": {
+"c": "hola\n",
+"m": "744",
+"t": "f"
+},
+"viejo/notas.txt": null
+},
+"salidas": []
+},
+"6622d22fb0f31393": {
+"codigos": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+2,
+2,
+2,
+2,
+2,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+2
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana/d",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"",
+"docs  fotos  lista.txt  notas.txt  numeros.txt  r.tar.gz  registro.log  vacia\n",
+"fotos/\nfotos/perro.jpg\nfotos/gato.jpg\n",
+".:\nfotos\n\n./fotos:\ngato.jpg  perro.jpg\n",
+"",
+"docs/\ndocs/a.txt\ndocs/b.txt\n",
+"fotos/\nfotos/perro.jpg\nfotos/gato.jpg\n",
+"tar (child): nada.tar.gz: Cannot open: No such file or directory\ntar (child): Error is not recoverable: exiting now\ntar: Child returned status 2\ntar: Error is not recoverable: exiting now\n",
+"tar: nada: Cannot stat: No such file or directory\ntar: Exiting with failure status due to previous errors\n",
+"tar: You must specify one of the '-Acdtrux', '--delete' or '--test-label' options\nTry 'tar --help' or 'tar --usage' for more information.\n",
+"\ngzip: stdin: not in gzip format\ntar: Child returned status 1\ntar: Error is not recoverable: exiting now\n",
+"tar: Cowardly refusing to create an empty archive\nTry 'tar --help' or 'tar --usage' for more information.\n",
+"3\n",
+"fotos/\nfotos/perro.jpg\nfotos/gato.jpg\n",
+"fotos\n",
+"gato.jpg  perro.jpg\n",
+"",
+"notas.txt\nlista.txt\n",
+"pan\nleche\nhuevo\n",
+"fotos/\nfotos/perro.jpg\nfotos/gato.jpg\n",
+"vacia/\nvacia/fotos/\nvacia/fotos/perro.jpg\nvacia/fotos/gato.jpg\n",
+"tar: nada: Cannot open: No such file or directory\ntar: Error is not recoverable: exiting now\n"
+]
+},
+"663f239351392525": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {
+"a.tmp": null,
+"b.tmp": null,
+"c.tmp": null,
+"fotos/gato.jpg": {
+"c": "",
+"m": "644",
+"t": "f"
+},
+"fotos/perro.jpg": {
+"c": "",
+"m": "644",
+"t": "f"
+},
+"fotos/playa.jpg": {
+"c": "",
+"m": "644",
+"t": "f"
+},
+"horario.pdf": {
+"c": "",
+"m": "644",
+"t": "f"
+},
+"textos/compras.txt": {
+"c": "pan\nleche\n",
+"m": "644",
+"t": "f"
+},
+"textos/notas.txt": {
+"c": "regar las plantas\n",
+"m": "644",
+"t": "f"
+}
+},
+"salidas": [
+"a.tmp  b.tmp  c.tmp\n",
+""
+]
+},
+"67b83341e168199a": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"conteo.txt": null
+},
+"salidas": []
+},
+"67c7d17078093003": {
+"codigos": [
+0,
+0,
+0,
+0,
+1,
+1,
+1,
+1,
+1,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"0 1 1 2\n",
+"1 2\n",
+"5 5\n",
+"16 1024\n",
+"bash: 1.5+1: syntax error: invalid arithmetic operator (error token is \".5+1\")\n",
+"bash: 1+: syntax error: operand expected (error token is \"+\")\n",
+"bash: 08: value too great for base (error token is \"08\")\n",
+"bash: 2**-1: exponent less than 0 (error token is \"1\")\n",
+"bash: 1/0: division by 0 (error token is \"0\")\n",
+"8 3 -3 1\n"
+]
+},
+"67d6092b294dd7eb": {
+"codigos": [
+0,
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana/fotos",
+"/home/ana/fotos/viajes",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"",
+"",
+"",
+""
+]
+},
+"68668b40971309c0": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"INFO inicio\nERROR disco lleno\nINFO copia lista\nAVISO poca memoria\n",
+"2\n"
+]
+},
+"687baa90ad80c565": {
+"codigos": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana/canción",
+"/home/ana/José María"
+],
+"estado": {},
+"salidas": [
+"'José María'  'año nuevo'   canción  'cara 🙂.txt'  \"it's.txt\"    niño.txt\n",
+"total 20\ndrwxr-xr-x 2 ana ana 4096 Dec 29 20:31 'José María'\ndrwxr-xr-x 2 ana ana 4096 Dec 29 20:31 'año nuevo'\ndrwxr-xr-x 2 ana ana 4096 Dec 29 20:31  canción\n-rw-r--r-- 1 ana ana   10 Dec 29 20:31 'cara 🙂.txt'\n-rw-r--r-- 1 ana ana    0 Dec 29 20:31 \"it's.txt\"\n-rw-r--r-- 1 ana ana    5 Dec 29 20:31  niño.txt\n",
+"'José María/'  'año nuevo/'   canción/\n",
+"José María\naño nuevo\ncanción\ncara 🙂.txt\nit's.txt\nniño.txt\n",
+"José María año nuevo canción cara 🙂.txt it's.txt niño.txt\n",
+"'José María'\n'año nuevo'\ncanción\n'cara 🙂.txt'\n\"it's.txt\"\nniño.txt\n",
+"10 cara 🙂.txt\n",
+"7 cara 🙂.txt\n",
+"/home/ana/canción\n",
+"/home/ana/José María\n"
+]
+},
+"69514a810495b4fb": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"fotos/gato.jpg": null,
+"fotos/perro.jpg": null,
+"fotos/playa.jpg": null,
+"gato.jpg": {
+"c": "",
+"m": "644",
+"t": "f"
+},
+"horario.pdf": {
+"c": "",
+"m": "644",
+"t": "f"
+},
+"lista.txt": {
+"c": "pan\nleche\n",
+"m": "644",
+"t": "f"
+},
+"notas.txt": {
+"c": "regar las plantas\n",
+"m": "644",
+"t": "f"
+},
+"perro.jpg": {
+"c": "",
+"m": "644",
+"t": "f"
+},
+"playa.jpg": {
+"c": "",
+"m": "644",
+"t": "f"
+}
+},
+"salidas": []
+},
+"697368d43b20fa3b": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {},
+"salidas": []
+},
+"69b33c10721d7784": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"secreto.txt": {
+"c": "el regalo es una bici\n",
+"m": "700",
+"t": "f"
+}
+},
+"salidas": []
+},
+"6aa4cd3dd7294e8c": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"Estoy en pwd\n"
+]
+},
+"6ac37dd96ba5362f": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana/servidor",
+"cwds": [
+"/home/ana/servidor"
+],
+"estado": {},
+"salidas": [
+"23:40 AVISO queda poco disco\n00:30 AVISO disco casi lleno\n01:15 ERROR Disco lleno\n"
+]
+},
+"6ac835d4016e272b": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"saluda.sh": null
+},
+"salidas": []
+},
+"6b0e4b5e812f5d77": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {},
+"salidas": []
+},
+"6b34c3a9eb420998": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"plan.sh": {
+"c": "echo plan\n",
+"m": "755",
+"t": "f"
+}
+},
+"salidas": [
+""
+]
+},
+"6bdfc2935c1be870": {
+"codigos": [
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"fotos  notas.txt  respaldo\n",
+"",
+""
+]
+},
+"6c4283c81874e649": {
+"codigos": [
+0,
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"",
+"",
+"fotos/\nfotos/gato.jpg\n",
+"fotos  respaldo.tar.gz\n"
+]
+},
+"6cb8f2ac966780fa": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"Luis vive en Puebla\n"
+]
+},
+"6d0d620376a1c62c": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"respaldo/respaldo": null
+},
+"salidas": []
+},
+"6d1ce8e309888985": {
+"codigos": [
+1,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"bash: cd: basura: No such file or directory\n",
+"notas.txt  tareas.txt\n"
+]
+},
+"6d50c0ad0cdc4f80": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"",
+"fotos  mis\n"
+]
+},
+"6d8950b44a510da9": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana/servidor",
+"cwds": [
+"/home/ana/servidor"
+],
+"estado": {},
+"salidas": [
+"01:15 ERROR Disco lleno\n01:16 ERROR respaldo fallido\n01:18 ERROR respaldo fallido\n01:19 ERROR servidor detenido\n"
+]
+},
+"6e45c2822d498ea4": {
+"codigos": [
+0,
+2
+],
+"cwd0": "/home/ana/fotos",
+"cwds": [
+"/home/ana/fotos",
+"/home/ana/fotos"
+],
+"estado": {},
+"salidas": [
+"gato.jpg  sol.jpg\n",
+"ls: cannot access 'fotos': No such file or directory\n"
+]
+},
+"6edfff9d0f27cd9e": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"INFO inicio\nERROR disco lleno\nINFO respaldo\nERROR sin red\n",
+"2\n"
+]
+},
+"6f0fe3ed3184c787": {
+"codigos": [
+0,
+127,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"",
+"bash: nombre: command not found\n",
+" vive en Puebla\n"
+]
+},
+"6f298a7408c28603": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"Hola Linux\n"
+]
+},
+"70ae50b9cd697984": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"Estoy en $(pwd)\n"
+]
+},
+"711849c2d5d6d193": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"total 16\n-rw-r--r-- 1 ana ana   15 Dec 29 03:07 diario.txt\ndrwxr-xr-x 2 ana ana 4096 Dec 29 03:07 fotos\n-rw-r--r-- 1 ana ana   22 Dec 29 03:07 respaldo.sh\n-rw-r--r-- 1 ana ana   11 Dec 29 03:07 tareas.txt\n"
+]
+},
+"716cf3eaa6172d71": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"",
+"Hola, $nombre\n"
+]
+},
+"71f2c7e1e51d3f08": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"borradores": {
+"c": null,
+"m": "755",
+"t": "d"
+},
+"fotos/gato.jpg": {
+"c": "",
+"m": "744",
+"t": "f"
+},
+"viejo": {
+"c": null,
+"m": "755",
+"t": "d"
+}
+},
+"salidas": []
+},
+"728adf5fe83da501": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"hola.sh": {
+"c": "#!/bin/bash\necho \"Hola otra vez\"\n",
+"m": "744",
+"t": "f"
+},
+"scripts/hola.sh": null
+},
+"salidas": []
+},
+"72a11fd0d7ff8ade": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"arroz\ncafe\n"
+]
+},
+"72a475f55345ba1c": {
+"codigos": [
+127
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"bash: Whoami: command not found\n"
+]
+},
+"72f79117cfe1c3cb": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana/fotos",
+"cwds": [
+"/home/ana/fotos",
+"/home/ana/fotos"
+],
+"estado": {},
+"salidas": [
+"gato.jpg  sol.jpg\n",
+"fotos  musica  notas.txt\n"
+]
+},
+"73432582d7aeb25d": {
+"codigos": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"alfa.txt                     notas.txt\nbeta_con_nombre_largo.txt    o\nc                            plan.txt\ncarpeta                      queso.txt\ndatos.csv                    registro.log\nejercicio_de_practica_01.py  script.sh\nfoto.jpg                     tareas.txt\ng.md                         u.txt\nhola.sh                      video_de_las_vacaciones.mp4\ninforme_final_version_2.pdf  web.html\njuego.py                     x.txt\nk.txt                        y\nlista_de_compras.txt         zeta.txt\nmapa.png\n",
+".                            mapa.png\n..                           notas.txt\nalfa.txt                     o\nbeta_con_nombre_largo.txt    plan.txt\nc                            queso.txt\ncarpeta                      registro.log\ndatos.csv                    script.sh\nejercicio_de_practica_01.py  tareas.txt\nfoto.jpg                     u.txt\ng.md                         video_de_las_vacaciones.mp4\nhola.sh                      web.html\ninforme_final_version_2.pdf  x.txt\njuego.py                     y\nk.txt                        zeta.txt\nlista_de_compras.txt\n",
+"archivo_numero_01.txt  archivo_numero_06.txt  archivo_numero_11.txt\narchivo_numero_02.txt  archivo_numero_07.txt  archivo_numero_12.txt\narchivo_numero_03.txt  archivo_numero_08.txt  archivo_numero_13.txt\narchivo_numero_04.txt  archivo_numero_09.txt  archivo_numero_14.txt\narchivo_numero_05.txt  archivo_numero_10.txt  corta\n",
+"alfa.txt                   lista_de_compras.txt  queso.txt   x.txt\nbeta_con_nombre_largo.txt  notas.txt             tareas.txt  zeta.txt\nk.txt                      plan.txt              u.txt\n",
+"zeta.txt                     lista_de_compras.txt\ny                            k.txt\nx.txt                        juego.py\nweb.html                     informe_final_version_2.pdf\nvideo_de_las_vacaciones.mp4  hola.sh\nu.txt                        g.md\ntareas.txt                   foto.jpg\nscript.sh                    ejercicio_de_practica_01.py\nregistro.log                 datos.csv\nqueso.txt                    carpeta\nplan.txt                     c\no                            beta_con_nombre_largo.txt\nnotas.txt                    alfa.txt\nmapa.png\n",
+"c  k.txt  o  u.txt  x.txt  y\n",
+"a  bb  ccc\n",
+"27\n",
+"ejercicio_de_practica_01.py  hola.sh  juego.py  script.sh\n",
+"alfa.txt  beta_con_nombre_largo.txt  c\n\ncarpeta:\narchivo_numero_01.txt  archivo_numero_06.txt  archivo_numero_11.txt\narchivo_numero_02.txt  archivo_numero_07.txt  archivo_numero_12.txt\narchivo_numero_03.txt  archivo_numero_08.txt  archivo_numero_13.txt\narchivo_numero_04.txt  archivo_numero_09.txt  archivo_numero_14.txt\narchivo_numero_05.txt  archivo_numero_10.txt  corta\n"
+]
+},
+"73455c94fa27df10": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana/musica/rock",
+"cwds": [
+"/home/ana/musica/rock"
+],
+"estado": {},
+"salidas": [
+"/home/ana/musica/rock\n"
+]
+},
+"73578def89149155": {
+"codigos": [
+1,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"rmdir: failed to remove 'mis_fotos': No such file or directory\n",
+"'mis fotos'   notas.txt\n"
+]
+},
+"73bff4402918990a": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"",
+"-r--rw---- 1 ana ana 5 Dec 29 03:07 nota.txt\n"
+]
+},
+"73e0267ff9f7e98a": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"",
+"-rw-r-xr-- 1 ana ana 17 Dec 29 03:07 hola.sh\n"
+]
+},
+"74a5d202ddb5f66c": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"#!/bin/bash\necho \"Hola, $1\"\necho 'Hola, $1'\n",
+"Hola, Luis\nHola, $1\n"
+]
+},
+"75e1690a4e310f9c": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {
+"fotos": {
+"c": null,
+"m": "755",
+"t": "d"
+},
+"textos": {
+"c": null,
+"m": "755",
+"t": "d"
+}
+},
+"salidas": [
+"a.tmp  b.tmp  c.tmp  gato.jpg  lista.txt  notas.txt  perro.jpg  playa.jpg\n",
+""
+]
+},
+"75e77064453ef4d2": {
+"codigos": [
+1,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"hola\n",
+"notas.txt  null\n"
+]
+},
+"769cc09ac96e2201": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"plan.sh": {
+"c": "echo plan\n",
+"m": "754",
+"t": "f"
+}
+},
+"salidas": [
+""
+]
+},
+"77bcfc8fb3c3634b": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"diario.txt": {
+"c": "querido diario\n",
+"m": "644",
+"t": "f"
+}
+},
+"salidas": []
+},
+"77eccdfafe1f020c": {
+"codigos": [
+0,
+1,
+1,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+1,
+1,
+1,
+1,
+1,
+1,
+0,
+0,
+0,
+1
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"",
+"mkdir: cannot create directory ‘uno’: File exists\n",
+"mkdir: cannot create directory ‘a/b’: No such file or directory\n",
+"",
+"a:\nb\n\na/b:\nc\n\na/b/c:\n",
+"",
+"a     fotos      notas.txt    registro.log  vacia  y\ndocs  lista.txt  numeros.txt  uno           x      z\n",
+"",
+"",
+"pan\nleche\nhuevo\n",
+"touch: cannot touch 'nada/x.txt': No such file or directory\n",
+"mkdir: missing operand\nTry 'mkdir --help' for more information.\n",
+"touch: missing file operand\nTry 'touch --help' for more information.\n",
+"mkdir: cannot create directory ‘notas.txt’: File exists\n",
+"mkdir: cannot create directory ‘notas.txt’: Not a directory\n",
+"mkdir: cannot create directory ‘fotos/’: File exists\n",
+"",
+"",
+"a/b/c:\nd.txt\n\nuno:\ne.txt\n",
+"mkdir: cannot create directory ‘uno’: File exists\n"
+]
+},
+"7884b6afee7f48ee": {
+"codigos": [
+1,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"hola\n",
+"notas.txt\n"
+]
+},
+"79c6c6f4a6353811": {
+"codigos": [
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"pera\nuva\nfresa\n",
+"fresa\npera\nuva\n",
+"pera\nuva\nfresa\n"
+]
+},
+"7a304a73cdc4155f": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"diario.txt": {
+"c": "lunes nublado\n",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": []
+},
+"7a3bee192edcc08c": {
+"codigos": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"",
+"foto1.jpg  foto2.jpg  foto3.jpg  notas.txt\n",
+"",
+"docs  src\n",
+"a b c 1 2 3 4 5 5 4 3 2 1 a b c d e abd acd x xy a b c a1 a2 b1 b2 {} {a} {a..} {a,b} {1..3}\n",
+"",
+"foto1.jpg  foto2.jpg  foto3.jpg  notas.txt  notas.txt.bak  proyecto\n",
+"1\n2\n3\n",
+"3\n",
+"notas.txt  notas.txt.bak  proyecto\n"
+]
+},
+"7a4b42c50bd58a6f": {
+"codigos": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+1,
+0,
+1,
+0,
+1,
+0,
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"3 notas.txt\n",
+"5 docs/a.txt\n",
+"16 notas.txt\n",
+" 3  3 16 notas.txt\n",
+" 3 notas.txt\n 6 lista.txt\n 9 total\n",
+"3\n",
+"3\n",
+"      3       3      16\n",
+"wc: nada: No such file or directory\n",
+" 3  3 notas.txt\n",
+"wc: fotos: Is a directory\n0 fotos\n",
+"5\n",
+" 3 notas.txt\nwc: nada: No such file or directory\n 3 total\n",
+"  5  17 105 registro.log\n  3   3  16 notas.txt\n  8  20 121 total\n",
+"105 registro.log\n",
+"4\n",
+"16 notas.txt\n"
+]
+},
+"7a80abf0fa286dad": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {
+"lista.txt": {
+"c": "pan\n",
+"m": "644",
+"t": "f"
+},
+"notas.txt": null,
+"viejo/notas.txt": {
+"c": "hola\n",
+"m": "644",
+"t": "f"
+}
+},
+"salidas": [
+"lista.txt  notas.txt  viejo\n",
+""
+]
+},
+"7a8ee2beb2ec5974": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"",
+"fotos  musica  videos\n"
+]
+},
+"7b593b5018d61c32": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"./docs/pagos/factura.pdf\n"
+]
+},
+"7c2b2c17e53abe85": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"./fotos/gato.jpg\n"
+]
+},
+"7c34fdd8feecf737": {
+"codigos": [
+0,
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"",
+"",
+"fotos/\nfotos/gato.jpg\n",
+"respaldo.tar.gz\n"
+]
+},
+"7c634a47f4aa888d": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"pan\nleche\npan\n",
+"pan\nleche\npan\n"
+]
+},
+"7d75f451a537273f": {
+"codigos": [],
+"cwd0": "/home/ana/servidor",
+"cwds": [],
+"estado": {},
+"salidas": []
+},
+"7d7a4bc541f2d65f": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+".  ..  gato.jpg\n"
+]
+},
+"7d9d201c68323e67": {
+"codigos": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+2,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+1,
+1,
+2
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"c 1\na 10\nb 2\n",
+"c 1\nb 2\na 10\n",
+"a 10\nb 2\nc 1\n",
+"uno$\n$\n$\ndos^Itab$\n",
+"uno$\n$\n$\ndos     tab$\n",
+"     1  uno\n\n\n     2  dos     tab\n",
+"uno\n\ndos     tab\n",
+"n.txt  p.txt  q.txt  t.txt\n",
+"ls: cannot access 'nuevo.txt': No such file or directory\n",
+"x\ny\n",
+"==> p.txt <==\nx\n",
+"mkdir: created directory 'x'\n",
+"mkdir: created directory 'y'\nmkdir: created directory 'y/z'\n",
+"rmdir: removing directory, 'x'\n",
+"rmdir: removing directory, 'y/z'\nrmdir: removing directory, 'y'\n",
+"'p.txt' -> 'r.txt'\n",
+"renamed 'r.txt' -> 's.txt'\n",
+"removed 's.txt'\n",
+"'d' -> 'd2'\n'd/e' -> 'd2/e'\n",
+"removed 'd2/e'\nremoved directory 'd2'\n",
+"rmdir: failed to remove '.': Invalid argument\n",
+"rm: cannot remove '/': Is a directory\n",
+"p.txt:1\nq.txt:0\ngrep: nada: No such file or directory\n"
+]
+},
+"7e77d746326638d5": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"09:15 sube video\n09:20 disco casi lleno\n09:21 se detiene\n"
+]
+},
+"7e95b6d10e58a2a2": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"Luis vive en Puebla\n"
+]
+},
+"7ed66dda7657a4c7": {
+"codigos": [
+1,
+1
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"hola\ncat: nada: No such file or directory\n",
+"hola\n"
+]
+},
+"7fc9e8e62bfc9e7a": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"tareas.txt": {
+"c": "lavar ropa\n",
+"m": "777",
+"t": "f"
+}
+},
+"salidas": []
+},
+"7fd593f53ef46781": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"hola.sh": {
+"c": "#!/bin/bash\necho \"Hola\"\n",
+"m": "755",
+"t": "f"
+}
+},
+"salidas": [
+"Hola\n"
+]
+},
+"801b7bc2e3651384": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"luis\nana\nluis\n",
+"ana\nluis\n"
+]
+},
+"801f07616f102e08": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"total 12\n-rw-r--r-- 1 ana ana 5 Dec 29 03:07 menu.txt\n-rw-rw-rw- 1 ana ana 5 Dec 29 03:07 nota.txt\n-rw------- 1 ana ana 6 Dec 29 03:07 plan.txt\n"
+]
+},
+"802209908d175fc0": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {
+"a.tmp": null,
+"b.tmp": null,
+"c.tmp": null,
+"fotos/gato.jpg": {
+"c": "",
+"m": "744",
+"t": "f"
+},
+"fotos/perro.jpg": {
+"c": "",
+"m": "744",
+"t": "f"
+},
+"fotos/playa.jpg": {
+"c": "",
+"m": "744",
+"t": "f"
+},
+"textos/compras.txt": {
+"c": "pan\nleche\n",
+"m": "744",
+"t": "f"
+},
+"textos/notas.txt": {
+"c": "regar las plantas\n",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": [
+"a.tmp  b.tmp  c.tmp\n",
+""
+]
+},
+"80dc3d0bee539421": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"fotos": {
+"c": null,
+"m": "744",
+"t": "d"
+}
+},
+"salidas": []
+},
+"80dc54a61dde6ed5": {
+"codigos": [
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"pan\nleche\n",
+"",
+"huevo\n"
+]
+},
+"81ab6369bccbf669": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"todo.txt": null
+},
+"salidas": []
+},
+"81f0cd4684df575c": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"playa.jpg  volcan.jpg\n"
+]
+},
+"81f4c4be83d3fb1c": {
+"codigos": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"7\n",
+"docs\nfotos\n",
+"10\n",
+"3\n",
+"3\n",
+"lista.txt\nnotas.txt\nnumeros.txt\n",
+"vacia\nregistro.log\nnumeros.txt\nnotas.txt\nlista.txt\nfotos\ndocs\n",
+"2\n",
+"hola\n",
+"hola\n",
+"gato.jpg\nperro.jpg\n",
+"ls: cannot access 'nada': No such file or directory\n0\n",
+"3\n",
+"pan\n",
+"6\n",
+"9\n",
+"2\n",
+"10\n",
+"cafe\nleche\n",
+"9\n",
+"gato.jpg\nperro.jpg\n",
+"pan\npan\nleche\nhuevo\n",
+"1\n",
+"5\n",
+"cat: nada: No such file or directory\n0\n",
+"hola\n",
+"perro.jpg\n",
+"cuenta.txt\ndocs\nfotos\nlista.txt\nnotas.txt\nnumeros.txt\norden.txt\nregistro.log\nt.txt\nvacia\n",
+"7 solo.txt\n",
+"",
+"x\n/home/ana\n",
+"[]\n",
+"/home/ana\n",
+"11\n",
+"11\n/home/ana\n"
+]
+},
+"8246e091e9ece88b": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana/fotos",
+"cwds": [
+"/home/ana/fotos"
+],
+"estado": {},
+"salidas": [
+"jazz  rock\n"
+]
+},
+"8271c71ceb91e407": {
+"codigos": [
+0,
+1,
+0,
+0,
+1,
+0,
+1,
+0,
+0,
+0,
+0,
+0,
+1,
+0,
+0,
+0,
+1,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"",
+"rm: cannot remove 'p/c': Permission denied\n",
+"1\n",
+"",
+"rm: cannot remove 'p/z.txt': Permission denied\n",
+"1\n",
+"rm: cannot remove 'p/z.txt': Permission denied\nrm: cannot remove 'p/c': Permission denied\n",
+"p:\nc  z.txt\n\np/c:\n",
+"",
+"",
+"",
+"z.txt\n",
+"chmod: cannot access 'p/c': No such file or directory\n",
+"",
+"q\n",
+"",
+"rm: cannot remove 'q/a.txt': Permission denied\nrm: cannot remove 'q/b': Permission denied\n",
+"a.txt  b\n",
+""
+]
+},
+"82b4f3eb630c7c21": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"respaldo/tareas/lista.txt": null,
+"tareas/lista.txt": {
+"c": "pan\nleche\n",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": []
+},
+"84986b2d0676a5ed": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana/expedicion",
+"/home/ana/expedicion"
+],
+"estado": {},
+"salidas": [
+"",
+"campamento  cueva  mapa.txt  rio\n"
+]
+},
+"84b1619afa8ed80e": {
+"codigos": [
+0,
+0,
+2,
+0,
+0,
+0,
+0,
+0,
+1,
+0,
+0,
+0,
+2,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"a.txt c1.txt c2.txt\n",
+"[z-a]*\n",
+"ls: cannot access '[a-Z]*': No such file or directory\n",
+"1024\n",
+"9\n",
+"porDefecto\n",
+"4 hola\n",
+"uno\ndos\n",
+"0\n",
+"5000\n",
+"bash: line 1: break: only meaningful in a `for', `while', or `until' loop\n1\nbash: line 1: break: only meaningful in a `for', `while', or `until' loop\n2\n",
+"Beta.txt  a.txt  c1.txt  c2.txt\n",
+"bash: syntax error near unexpected token `newline'\n",
+"a\n\nb\n",
+"3 1 -2\n",
+"c1.txt c2.txt\n",
+"Beta.txt c1.txt c2.txt\n",
+"",
+"uno\ndos\n",
+"mv: not replacing 'c1.txt'\na.txt\n",
+"mv: not replacing 'c1.txt'\n1\n",
+"cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead\n0\n",
+"cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead\nuno\ndos\n"
+]
+},
+"855fdb7332ae598a": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"",
+"-rwxrwxrwx 1 ana ana 5 Dec 29 03:07 nota.txt\n"
+]
+},
+"8575b3112ef98878": {
+"codigos": [
+1,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"hola\n",
+"errores.txt  notas.txt\n"
+]
+},
+"85bf82b63c9859c8": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"2\n9\n10\n"
+]
+},
+"86837afb948caea6": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+".  ..  .oculta.jpg  sol.jpg\n"
+]
+},
+"86b2fa785d8d1bda": {
+"codigos": [
+1,
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana/Documentos"
+],
+"estado": {},
+"salidas": [
+"bash: cd: documentos: No such file or directory\n",
+"tarea.txt\n",
+"",
+""
+]
+},
+"86c2f8d4268577c4": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"fotos\n"
+]
+},
+"86db318ab1bf64a0": {
+"codigos": [
+1
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"todo.txt": {
+"c": "hola\ncat: nada: No such file or directory\n",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": [
+""
+]
+},
+"86ef2529dac60017": {
+"codigos": [
+1
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"todo.txt": {
+"c": "hola\ncat: nada: No such file or directory\n",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": [
+""
+]
+},
+"870b9d994bcae9be": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"fotos": {
+"c": null,
+"m": "755",
+"t": "d"
+}
+},
+"salidas": [
+""
+]
+},
+"87940f226c4782b6": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"-rw-r----- 1 ana ana 8 Dec 29 03:07 pago.txt\n"
+]
+},
+"8867d1f28db9dc5f": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"pan\nleche\nhuevo\n"
+]
+},
+"88a564a7ac9d86e4": {
+"codigos": [
+0,
+0,
+0,
+1,
+1,
+0,
+0,
+0,
+0,
+0,
+0,
+1,
+1,
+1,
+1,
+0,
+0,
+0,
+1,
+1,
+0,
+0,
+0,
+1
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"pan\nleche\nhuevo\n",
+"pan\nleche\nhuevo\npan\nleche\npan\ncafe\nleche\npan\n",
+"     1  pan\n     2  leche\n     3  huevo\n",
+"cat: nada: No such file or directory\n",
+"cat: fotos: Is a directory\n",
+"pan\nleche\n",
+"pan\nleche\n",
+"pan\nleche\npan\ncafe\nleche\npan\n",
+"leche\npan\n",
+"pan\n",
+"==> notas.txt <==\npan\n\n==> lista.txt <==\npan\n",
+"head: cannot open 'nada' for reading: No such file or directory\n",
+"tail: cannot open 'nada' for reading: No such file or directory\n",
+"head: error reading 'fotos': Is a directory\n",
+"head: invalid number of lines: ‘x’\n",
+"leche\nhuevo\n",
+"pan\nleche\n",
+"",
+"cat: nada: No such file or directory\npan\nleche\nhuevo\n",
+"==> notas.txt <==\nleche\nhuevo\ntail: cannot open 'nada' for reading: No such file or directory\n",
+"pan\nleche\nhuevo\n",
+"pan\nleche\nhuevo\n",
+"pan\nleche\n",
+"tail: invalid option -- 'y'\nTry 'tail --help' for more information.\n"
+]
+},
+"893092b85fd3db08": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"2\n9\n10\n"
+]
+},
+"8934aafb0895f579": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"./servidor/registro.log\n"
+]
+},
+"8967330d72484fa7": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {
+"datos.tmp": null,
+"foto.jpg": {
+"c": "",
+"m": "744",
+"t": "f"
+},
+"notas.txt": {
+"c": "hola\n",
+"m": "744",
+"t": "f"
+},
+"prueba.tmp": null,
+"viejo.tmp": null
+},
+"salidas": [
+"datos.tmp  prueba.tmp  viejo.tmp\n",
+""
+]
+},
+"89ebed848b07adef": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {
+"tareas.txt": {
+"c": "lavar ropa\n",
+"m": "644",
+"t": "f"
+}
+},
+"salidas": [
+"total 16\n-rw------- 1 ana ana   15 Dec 29 03:09 diario.txt\ndrwxr-xr-x 2 ana ana 4096 Dec 29 03:09 fotos\n-rwxr--r-- 1 ana ana   22 Dec 29 03:09 respaldo.sh\n-rwxrwxrwx 1 ana ana   11 Dec 29 03:09 tareas.txt\n",
+""
+]
+},
+"8a13a73ca760c042": {
+"codigos": [
+0,
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana/fotos",
+"/home/ana/fotos/viajes",
+"/home/ana",
+"/home/ana/fotos/viajes"
+],
+"estado": {},
+"salidas": [
+"",
+"",
+"",
+"/home/ana/fotos/viajes\n"
+]
+},
+"8a734936852cca89": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+""
+]
+},
+"8a7d207321bfef65": {
+"codigos": [
+2,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"ls: cannot access '*.jpg': No such file or directory\n",
+"fotos/gato.jpg  fotos/perro.jpg\n",
+"fotos/gato.jpg fotos/perro.jpg\n",
+"a.txt  b.txt  gato.jpg  perro.jpg\n",
+".oculto\n",
+"docs/ fotos/ vacia/\n",
+"docs/  fotos/  vacia/\n",
+"fotos/gato.jpg\n",
+"docs  fotos  registro.log  vacia\n",
+"*.txt\n",
+"fotos/gato.jpg\n",
+"fotos/gato.jpg fotos/perro.jpg\n",
+"fotos:\n\nvacia:\ngato.jpg  perro.jpg\n",
+"",
+"docs\n",
+"d*\n",
+"d*\n",
+"a.txt  b.txt  gato.jpg  perro.jpg\n",
+"docs  fotos  registro.log\n"
+]
+},
+"8b0ba0446b14cf9e": {
+"codigos": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+1,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"1\n",
+"1\n",
+"1\n",
+"El niño comió\n",
+"El niño comió\n",
+"El niño comió\n",
+"pan empanadas\n",
+"0\n",
+"pan\npan\n",
+"pan\n"
+]
+},
+"8b31e76523f6325d": {
+"codigos": [
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana/fotos",
+"/home/ana/fotos/viajes",
+"/home/ana/fotos"
+],
+"estado": {},
+"salidas": [
+"",
+"",
+""
+]
+},
+"8b3bff61e1869c66": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"bash: cd: basura: No such file or directory\n",
+""
+]
+},
+"8b5b30c049d9ffd0": {
+"codigos": [
+126,
+0,
+0,
+126
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"bash: ./hola.sh: Permission denied\n",
+"Hola\n",
+"",
+"bash: ./hola.sh: Permission denied\n"
+]
+},
+"8bfd74ca7c7e1b6a": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"ERROR disco lleno\n"
+]
+},
+"8c1629d3ac34d54c": {
+"codigos": [
+0,
+1,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"INFO inicio\nERROR disco lleno\nError de red\n",
+"",
+"INFO inicio\nERROR disco lleno\nError de red\n"
+]
+},
+"8cb8fd7917a6cee7": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana/expedicion",
+"cwds": [
+"/home/ana/expedicion"
+],
+"estado": {},
+"salidas": [
+".  ..  .brujula  fogata.txt  tienda.txt\n"
+]
+},
+"8d63953ed0efebf2": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"musica": {
+"c": null,
+"m": "755",
+"t": "d"
+},
+"musica.tar.gz": {
+"c": "\u001f�\b\u0000\u0000\u0000\u0000\u0000\u0000\u0003��M\n�0\u0010��\u001c%'��Mr�\u00187]$\u0015k��kQA\u0010\u0011�]\u0014�g�-f`\u0006�:\u000e]�[�$s�D��)��|RV�\r��$Q\u0019�x�eѯ\u001e�ᔏZ�sn�]���m�R��ɭt}�ԃ���Tp\f���KAi3�+���\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�u\u00059Q��\u0000(\u0000\u0000",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": [
+""
+]
+},
+"8d9599ecebec2da8": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+".  ..  .clave  gato.jpg  sol.jpg\n"
+]
+},
+"8da140ef13455f16": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"9\n10\n2\n",
+"10\n2\n9\n"
+]
+},
+"8e96e6b7df92b9e0": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana/servidor",
+"cwds": [
+"/home/ana/servidor"
+],
+"estado": {},
+"salidas": [
+"01:15 ERROR Disco lleno\n01:16 ERROR respaldo fallido\n01:18 ERROR respaldo fallido\n01:19 ERROR servidor detenido\n"
+]
+},
+"8ed3b7b0790e937b": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana/servidor",
+"cwds": [
+"/home/ana/servidor"
+],
+"estado": {},
+"salidas": [
+"12 registro.log\n"
+]
+},
+"8f00433f9c1e4949": {
+"codigos": [
+126,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"bash: ./hola.sh: Permission denied\n",
+"hola.sh\n"
+]
+},
+"8f2d630babe3e89a": {
+"codigos": [
+0,
+126,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"echo \"Hola, Ana\"\n",
+"bash: ./hola.sh: Permission denied\n",
+"",
+"Hola, Ana\n"
+]
+},
+"90857e94f3f2d6b4": {
+"codigos": [
+1
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"todo.txt": {
+"c": "hola\ncat: nada: No such file or directory\n",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": [
+""
+]
+},
+"90dc6cd033675119": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"notas.txt\n"
+]
+},
+"9160771e2288e972": {
+"codigos": [
+0,
+1
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"fotos  notas.txt\n",
+"cat: fotos: Is a directory\n"
+]
+},
+"91689750a182902d": {
+"codigos": [
+0,
+1,
+0,
+0,
+0,
+1,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+1,
+0,
+0,
+0,
+0,
+0,
+1
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana/z",
+"/home/ana/z",
+"/home/ana/z",
+"/home/ana/z",
+"/home/ana/z",
+"/home/ana/z",
+"/home/ana/z",
+"/home/ana/z",
+"/home/ana/z",
+"/home/ana/z",
+"/home/ana/z",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"si\n",
+"",
+"no\n",
+"",
+"/home/ana/z\n",
+"bash: cd: nada: No such file or directory\n",
+"bash: cd: nada: No such file or directory\nno existe\n",
+"0\n",
+"1\n",
+"ls: cannot access 'nada': No such file or directory\n2\n",
+"bash: foo: command not found\n127\n",
+"0\n",
+"a\nb\n",
+"c\n",
+"a\nb\n",
+"notas.txt\nexiste\n",
+"sin archivo\n",
+"mkdir: cannot create directory ‘fotos’: File exists\n",
+"creada\n",
+"3\nhay\n",
+"no hay\n",
+"0\n0\n",
+"rm: cannot remove 'nada': No such file or directory\nsigue\n",
+"rm: cannot remove 'nada': No such file or directory\n"
+]
+},
+"91c2765e2926342e": {
+"codigos": [],
+"cwd0": "/home/ana/fotos/viajes",
+"cwds": [],
+"estado": {},
+"salidas": []
+},
+"91cb240074eac95e": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana/expedicion/rio",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"",
+"/home/ana\n"
+]
+},
+"927cf5f51fc0a520": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"pan\nleche\nhuevo\n"
+]
+},
+"92fff567a6f1ada9": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+".\n./fotos\n./fotos/viajes\n"
+]
+},
+"931983c6f367f60e": {
+"codigos": [
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana/fotos",
+"/home/ana/fotos",
+"/home/ana/fotos/viajes"
+],
+"estado": {},
+"salidas": [
+"",
+"gato.jpg  sol.jpg  viajes\n",
+""
+]
+},
+"931a115007748298": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"",
+"-rwxr--r-- 1 ana ana 17 Dec 29 03:07 hola.sh\n"
+]
+},
+"939324fbc98b3825": {
+"codigos": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+1,
+0,
+2,
+0,
+2,
+0,
+0,
+0,
+0,
+0,
+1,
+0,
+2,
+0,
+0,
+0,
+0,
+1,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+2
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"pan\npan\npan\n",
+"1:pan\n3:pan\n6:pan\n",
+"3\n",
+"leche\ncafe\nleche\n",
+"hola mundo\nHola Ana\n",
+"hola mundo\n",
+"docs/a.txt:hola mundo\ndocs/b.txt:hola otra vez\n",
+"docs/a.txt:hola mundo\ndocs/b.txt:hola otra vez\n",
+"docs/a.txt\ndocs/b.txt\n",
+"",
+"1\n",
+"grep: nada: No such file or directory\n",
+"2\n",
+"grep: fotos: Is a directory\n",
+"08:05 ERROR disco lleno\n08:09 ERROR disco lleno\n",
+"2\n",
+"2:08:05 ERROR disco lleno\n4:08:09 ERROR disco lleno\n",
+"08:00 INFO inicio\n08:05 ERROR disco lleno\n08:07 INFO reintento\n08:09 ERROR disco lleno\n",
+"08:00 INFO inicio\n08:05 ERROR disco lleno\n08:07 INFO reintento\n08:09 ERROR disco lleno\n08:10 AVISO lento\n",
+"",
+"2:08:05 ERROR disco lleno\n4:08:09 ERROR disco lleno\n",
+"Usage: grep [OPTION]... PATTERNS [FILE]...\nTry 'grep --help' for more information.\n",
+"docs/a.txt:1:hola mundo\ndocs/b.txt:1:hola otra vez\n",
+"docs/a.txt:1\ndocs/b.txt:1\n",
+"hola mundo\nhola otra vez\n",
+"3\n",
+"0\n",
+"leche\nleche\n",
+"pan\npan\ncafe\npan\n",
+"pan\npan\ncafe\npan\n",
+"leche\ncafe\nleche\n",
+"2\n",
+"docs/a.txt:Hola Ana\n",
+"registro.log:08:05 ERROR disco lleno\nregistro.log:08:09 ERROR disco lleno\n",
+"docs/a.txt:hola mundo\ndocs/b.txt:hola otra vez\n",
+"grep: invalid option -- 'K'\nUsage: grep [OPTION]... PATTERNS [FILE]...\nTry 'grep --help' for more information.\n"
+]
+},
+"93997690f302750a": {
+"codigos": [
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana/prueba",
+"/home/ana/prueba"
+],
+"estado": {
+"proyecto/plan.txt": {
+"c": "espacio\nprogramas\nrespaldo\n",
+"m": "744",
+"t": "f"
+},
+"prueba/proyecto/plan.txt": {
+"c": "espacio\nprogramas\nrespaldo\n",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": [
+"",
+"",
+""
+]
+},
+"93b769acb56b4dfe": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"foto.jpg.bak": null,
+"lista.txt": {
+"c": "pan\n",
+"m": "644",
+"t": "f"
+},
+"lista.txt.bak": {
+"c": "pan\n",
+"m": "644",
+"t": "f"
+},
+"notas.txt": {
+"c": "hola\n",
+"m": "644",
+"t": "f"
+},
+"notas.txt.bak": {
+"c": "hola\n",
+"m": "644",
+"t": "f"
+},
+"tareas.txt": {
+"c": "lavar\n",
+"m": "644",
+"t": "f"
+},
+"tareas.txt.bak": {
+"c": "lavar\n",
+"m": "644",
+"t": "f"
+}
+},
+"salidas": [
+""
+]
+},
+"93cf291ea794a0d1": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"mi lista.txt": {
+"c": "pan\nleche\n",
+"m": "744",
+"t": "f"
+},
+"mi_lista.txt": null
+},
+"salidas": []
+},
+"951529d986479826": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"pan\nleche\nhuevo\narroz\nqueso\n",
+"pan\nleche\n"
+]
+},
+"95227bc541eb7076": {
+"codigos": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"archivo lista.txt\narchivo notas.txt\narchivo numeros.txt\n",
+"1\n2\n3\n",
+"si\n",
+"no\n",
+"carpeta\n",
+"vuelta 1\nvuelta 2\nvuelta 3\n",
+"mayor\n",
+"distintos\n",
+"0\n",
+"fotos/gato.jpg\nfotos/perro.jpg\n",
+"1\n",
+"carpeta\n",
+"a1\na2\nb1\nb2\n",
+"*.jpg\n",
+"hay pan\n",
+"no pude\n",
+"3\n",
+"1\n3\n",
+"1\n",
+"vacio\n",
+"lleno\n",
+"1\n",
+"distintos\n"
+]
+},
+"95d7a23c5d8d747c": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"notas/martes.txt:cita con el dentista\n"
+]
+},
+"962ee68035510e3a": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"#!/bin/bash\necho \"Hola, $1\"\n",
+"Hola, Ana,Luisa\n"
+]
+},
+"9661d5d7f804151d": {
+"codigos": [],
+"cwd0": "/home/ana/expedicion/rio",
+"cwds": [],
+"estado": {},
+"salidas": []
+},
+"967040cb3f2adafe": {
+"codigos": [
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {
+"lista.txt": {
+"c": "pan\nleche\n",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": [
+"",
+"",
+"pan\nleche\n"
+]
+},
+"968388437af6c107": {
+"codigos": [
+0,
+0,
+0,
+1,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+1
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana/fotos",
+"/home/ana/Fotos",
+"/home/ana/Fotos"
+],
+"estado": {},
+"salidas": [
+" Notas.txt  'mi lista.txt'   notas.txt\n",
+"Notas.txt\n'mi lista.txt'\nnotas.txt\n",
+"total 12\n-rw-r--r-- 1 ana ana 2 Dec 29 02:55  Notas.txt\n-rw-r--r-- 1 ana ana 2 Dec 29 02:55 'mi lista.txt'\n-rw-r--r-- 1 ana ana 2 Dec 29 02:55  notas.txt\n",
+"cat: mi: No such file or directory\ncat: lista.txt: No such file or directory\n",
+"a\n",
+"a\n",
+"a\n",
+"",
+" Notas.txt   fotos  'mi lista.txt'   mis   notas.txt\n",
+"",
+" Notas.txt   fotos  'mi lista.txt'   mis  'mis fotos'   notas.txt\n",
+" mis  'mis fotos'\n",
+"",
+" Notas.txt  'mi lista.txt'   notas.txt\n",
+"",
+" Notas.txt  'mi lista.txt'   notas.txt\n",
+" .   ..   .secreto   Notas.txt  'mi lista.txt'   notas.txt\n",
+"N\nn\n",
+"13\n",
+"3\n",
+"Notas.txt\nmi lista.txt\nnotas.txt\n",
+"Notas.txt  mi_lista.txt  notas.txt\n",
+" Notas.txt  'a b'  'c d'   mi_lista.txt   notas.txt\n",
+"'a b'  'c d'\n",
+" Notas.txt  'c d'   mi_lista.txt   notas.txt\n",
+"foto1.jpg  foto2.jpg\n",
+"foto1.jpg  foto10.jpg  foto2.jpg\n",
+"foto1.jpg foto2.jpg\n",
+" Notas.txt   foto1.jpg    foto2.jpg   mi_lista.txt\n'c d'        foto10.jpg  \"it's\"       notas.txt\n",
+" Fotos      'c d'        foto10.jpg   fotos   mi_lista.txt\n Notas.txt   foto1.jpg   foto2.jpg   \"it's\"   notas.txt\n",
+"/home/ana/fotos\n",
+"/home/ana/Fotos\n",
+"bash: cd: ../FOTOS: No such file or directory\n"
+]
+},
+"9771159cacc7fdb0": {
+"codigos": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+2,
+2,
+2,
+2,
+2,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+2,
+0,
+0,
+0,
+2,
+0,
+0,
+0,
+0,
+2
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana/d",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"",
+"docs  fotos  lista.txt  notas.txt  numeros.txt  r.tar.gz  registro.log  vacia\n",
+"fotos/\nfotos/perro.jpg\nfotos/gato.jpg\n",
+".:\nfotos\n\n./fotos:\ngato.jpg  perro.jpg\n",
+"",
+"docs/\ndocs/a.txt\ndocs/b.txt\n",
+"fotos/\nfotos/perro.jpg\nfotos/gato.jpg\n",
+"tar (child): nada.tar.gz: Cannot open: No such file or directory\ntar (child): Error is not recoverable: exiting now\ntar: Child returned status 2\ntar: Error is not recoverable: exiting now\n",
+"tar: nada: Cannot stat: No such file or directory\ntar: Exiting with failure status due to previous errors\n",
+"tar: You must specify one of the '-Acdtrux', '--delete' or '--test-label' options\nTry 'tar --help' or 'tar --usage' for more information.\n",
+"\ngzip: stdin: not in gzip format\ntar: Child returned status 1\ntar: Error is not recoverable: exiting now\n",
+"tar: Cowardly refusing to create an empty archive\nTry 'tar --help' or 'tar --usage' for more information.\n",
+"3\n",
+"fotos/\nfotos/perro.jpg\nfotos/gato.jpg\n",
+"fotos\n",
+"gato.jpg  perro.jpg\n",
+"",
+"notas.txt\nlista.txt\n",
+"pan\nleche\nhuevo\n",
+"fotos/\nfotos/perro.jpg\nfotos/gato.jpg\n",
+"vacia/\nvacia/fotos/\nvacia/fotos/perro.jpg\nvacia/fotos/gato.jpg\n",
+"tar: nada: Cannot open: No such file or directory\ntar: Error is not recoverable: exiting now\n",
+"tar: Removing leading `../' from member names\n",
+"docs/\ndocs/a.txt\ndocs/b.txt\n",
+".  ..  docs\n",
+"tar: respaldo: Not found in archive\ntar: Exiting with failure status due to previous errors\n",
+"2\n",
+"fotos/gato.jpg\n",
+"tar: nada: Not found in archive\ntar: Exiting with failure status due to previous errors\n2\n",
+".:\nfotos\n\n./fotos:\ngato.jpg\n",
+"fotos/\nfotos/perro.jpg\nfotos/gato.jpg\ntar: nada: Not found in archive\ntar: Exiting with failure status due to previous errors\n"
+]
+},
+"977175bbc9c2f7da": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"lista.txt": {
+"c": "pan\n",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": []
+},
+"9787a0067b3eaceb": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {},
+"salidas": []
+},
+"978b82f5a2b081f8": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"ana\n"
+]
+},
+"97e1470933b548a2": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"contenido.txt": {
+"c": "gato.jpg\nplaya.jpg\n",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": [
+""
+]
+},
+"9850d6b77372b36c": {
+"codigos": [
+0,
+0,
+2,
+1,
+1,
+0,
+0,
+0,
+0,
+1,
+1,
+2,
+2,
+2,
+0,
+2,
+2,
+0,
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"ls --help\n",
+"usa --help para ver la ayuda\n",
+"bash: .: filename argument required\n.: usage: . filename [arguments]\n",
+"sleep: missing operand\nTry 'sleep --help' for more information.\n",
+"sleep: invalid time interval ‘abc’\nTry 'sleep --help' for more information.\n",
+"0\n",
+"ba\n",
+"     1  a\n     2  b",
+"0.1\n0.2\n0.3\n0.4\n0.5\n",
+"seq: invalid floating point argument: ‘’\nTry 'seq --help' for more information.\n",
+"basename: missing operand\nTry 'basename --help' for more information.\n",
+"grep: Unmatched ( or \\(\n",
+"grep: Unmatched ( or \\(\n",
+"grep: Invalid regular expression\n",
+"a-b\nc-\n",
+"bash: syntax error near unexpected token `in'\n",
+"kill: usage: kill [-s sigspec | -n signum | -sigspec] pid | jobspec ... or kill -l [sigspec]\n",
+" 1) SIGHUP       2) SIGINT       3) SIGQUIT      4) SIGILL       5) SIGTRAP\n",
+"1\n",
+"GNU/Linux\n",
+"uname: invalid option -- 'x'\n"
+]
+},
+"98c517c45065d144": {
+"codigos": [
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {
+"lista.txt": {
+"c": "hola\n",
+"m": "744",
+"t": "f"
+},
+"notas.txt": null,
+"respaldo/notas.txt": {
+"c": "hola\n",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": [
+"",
+"",
+""
+]
+},
+"98dec4d45005123e": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"#!/bin/bash\necho \"Hola, $1\"\n",
+"Hola, Ana+Luisa\n"
+]
+},
+"9995c7d06f02f663": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"total 12\ndrwxr-xr-x 2 ana ana 4096 Dec 29 03:04 fotos\n-rw-r--r-- 1 ana ana    5 Dec 29 03:04 notas\ndrwxr-xr-x 2 ana ana 4096 Dec 29 03:04 tarea\n"
+]
+},
+"9a02309c06700c41": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"fotos/gato.jpg": {
+"c": "",
+"m": "744",
+"t": "f"
+},
+"fotos/perro.jpg": {
+"c": "",
+"m": "744",
+"t": "f"
+},
+"fotos/playa.jpg": {
+"c": "",
+"m": "744",
+"t": "f"
+},
+"gato.jpg": null,
+"lista.txt": {
+"c": "pan\nleche\n",
+"m": "744",
+"t": "f"
+},
+"notas.txt": {
+"c": "regar las plantas\n",
+"m": "744",
+"t": "f"
+},
+"perro.jpg": null,
+"playa.jpg": null
+},
+"salidas": [
+""
+]
+},
+"9ab29e947eb06688": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"INFO inicio\nERROR disco lleno\nINFO respaldo\nERROR sin red\n",
+""
+]
+},
+"9de76d15ce500428": {
+"codigos": [
+126,
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"bash: ./hola.sh: Permission denied\n",
+"Hola\n",
+"",
+"Hola\n"
+]
+},
+"9de9c808bac7198e": {
+"codigos": [
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"ana\n",
+"Hola\n",
+"/home/ana\n"
+]
+},
+"9e41c64691beceea": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {},
+"salidas": []
+},
+"9e5261a31bc1fa1d": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"prepara.sh": {
+"c": "#!/bin/bash\n# prepara la carpeta de trabajo\nmkdir trabajo\ntouch trabajo/plan.txt\necho \"Carpeta lista\"\n",
+"m": "755",
+"t": "f"
+}
+},
+"salidas": [
+""
+]
+},
+"9e8866d96021b867": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"home\n"
+]
+},
+"9e889a6cd2360352": {
+"codigos": [
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"fotos\n",
+"",
+"fotos  respaldo.tar.gz\n"
+]
+},
+"9e95b1516087dde9": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"quien.txt": null
+},
+"salidas": []
+},
+"9ec95e20e6a45bc9": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"Luis vive en Puebla\n"
+]
+},
+"9ed37f79fca4d856": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+".  ..  .bashrc  fotos  musica\n"
+]
+},
+"a016b64fe49779a1": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"fotos/gato.jpg": {
+"c": "",
+"m": "644",
+"t": "f"
+},
+"fotos/perro.jpg": {
+"c": "",
+"m": "644",
+"t": "f"
+},
+"fotos/playa.jpg": {
+"c": "",
+"m": "644",
+"t": "f"
+},
+"gato.jpg": null,
+"horario.pdf": {
+"c": "",
+"m": "644",
+"t": "f"
+},
+"lista.txt": {
+"c": "pan\nleche\n",
+"m": "644",
+"t": "f"
+},
+"notas.txt": {
+"c": "regar las plantas\n",
+"m": "644",
+"t": "f"
+},
+"perro.jpg": null,
+"playa.jpg": null
+},
+"salidas": [
+""
+]
+},
+"a02c2ce82eeb21c4": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"borrador.txt": {
+"c": "Mi tarea\n",
+"m": "744",
+"t": "f"
+},
+"entregas/final.txt": null,
+"final.txt": null
+},
+"salidas": []
+},
+"a076f2847b4d8076": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {
+"a.tmp": {
+"c": "",
+"m": "644",
+"t": "f"
+},
+"b.tmp": {
+"c": "",
+"m": "644",
+"t": "f"
+},
+"c.tmp": {
+"c": "",
+"m": "644",
+"t": "f"
+},
+"compras.txt": null,
+"fotos/gato.jpg": {
+"c": "",
+"m": "644",
+"t": "f"
+},
+"horario.pdf": {
+"c": "",
+"m": "644",
+"t": "f"
+},
+"lista.txt": null,
+"notas.txt": null,
+"textos/compras.txt": {
+"c": "pan\nleche\n",
+"m": "644",
+"t": "f"
+},
+"textos/lista.txt": null,
+"textos/notas.txt": {
+"c": "regar las plantas\n",
+"m": "644",
+"t": "f"
+}
+},
+"salidas": [
+"",
+""
+]
+},
+"a08ef7beeb1b56ae": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"Luis vive en Puebla\n"
+]
+},
+"a0d6c070a3990f82": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {
+"fotos/gato.jpg": {
+"c": "",
+"m": "644",
+"t": "f"
+},
+"fotos/perro.jpg": {
+"c": "",
+"m": "644",
+"t": "f"
+},
+"fotos/playa.jpg": {
+"c": "",
+"m": "644",
+"t": "f"
+},
+"respaldo/gato.jpg": {
+"c": "",
+"m": "644",
+"t": "f"
+},
+"respaldo/perro.jpg": {
+"c": "",
+"m": "644",
+"t": "f"
+},
+"respaldo/playa.jpg": {
+"c": "",
+"m": "644",
+"t": "f"
+}
+},
+"salidas": [
+"",
+"gato.jpg  perro.jpg  playa.jpg\n"
+]
+},
+"a13d9dca80f06a47": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"prepara.sh": {
+"c": "#!/bin/bash\n# prepara la carpeta de trabajo\nmkdir trabajo\ntouch trabajo/plan.txt\necho \"Carpeta lista\"\n",
+"m": "644",
+"t": "f"
+}
+},
+"salidas": []
+},
+"a289c09673311db3": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"rojo\nazul\nrojo\n",
+"      1 azul\n      2 rojo\n"
+]
+},
+"a2fe9b0e001bd14b": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"diario.txt": {
+"c": "querido diario\n",
+"m": "700",
+"t": "f"
+}
+},
+"salidas": [
+""
+]
+},
+"a42cd15de1bcfd83": {
+"codigos": [
+0,
+0,
+0,
+1,
+1,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+127,
+127,
+127,
+0,
+127,
+0,
+0,
+0,
+127,
+126,
+126,
+127,
+126,
+0,
+0,
+2,
+2,
+2,
+2,
+2,
+2,
+1,
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana/fotos",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"ana\n",
+"ana\n",
+"/usr/bin/ls\n",
+"",
+"",
+"",
+"notas.txt\n",
+"1\n2\n3\n",
+"2\n3\n4\n",
+"huevo\nleche\npan\n",
+"hola\n",
+"a\nb\n",
+"bash: foo: command not found\n",
+"bash: ls-l: command not found\n",
+"bash: Ls: command not found\n",
+"/home/ana\n",
+"bash: PWD: command not found\n",
+"/home/ana\n",
+"/home/ana/fotos\n/home/ana\n",
+"0\n",
+"bash: notas.txt: command not found\n",
+"bash: ./notas.txt: Permission denied\n",
+"bash: /home/ana/notas.txt: Permission denied\n",
+"bash: fotos: command not found\n",
+"bash: ./fotos: Is a directory\n",
+"      1       1       5\n",
+"docs  fotos  lista.txt  notas.txt  numeros.txt  registro.log  vacia\n/home/ana\n",
+"bash: syntax error near unexpected token `;'\n",
+"bash: syntax error: unexpected end of file\n",
+"bash: syntax error near unexpected token `|'\n",
+"bash: syntax error near unexpected token `a'\n",
+"bash: syntax error: unexpected end of file\n",
+"bash: syntax error near unexpected token `;'\n",
+"whoami: extra operand ‘ana’\nTry 'whoami --help' for more information.\n",
+"/home/ana\n",
+"//caso.sh\n",
+"1\n"
+]
+},
+"a47819e35f96fab1": {
+"codigos": [
+0,
+0,
+1,
+1,
+0,
+0,
+1,
+0,
+1,
+1,
+0,
+1,
+1,
+0,
+0,
+1,
+1,
+0,
+0,
+1
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"",
+"docs  fotos  lista.txt  numeros.txt  registro.log  vacia\n",
+"rm: cannot remove 'nada': No such file or directory\n",
+"rm: cannot remove 'fotos': Is a directory\n",
+"",
+"docs  lista.txt  numeros.txt  registro.log  vacia\n",
+"rmdir: failed to remove 'docs': Directory not empty\n",
+"",
+"rmdir: failed to remove 'nada': No such file or directory\n",
+"rmdir: failed to remove 'lista.txt': Not a directory\n",
+"",
+"rm: missing operand\nTry 'rm --help' for more information.\n",
+"rm: cannot remove 'nada': No such file or directory\n",
+"",
+"lista.txt  numeros.txt  registro.log\n",
+"rm: cannot remove '.': Is a directory\n",
+"rm: refusing to remove '.' or '..' directory: skipping '..'\n",
+"",
+"registro.log\n",
+"rm: invalid option -- 'z'\nTry 'rm --help' for more information.\n"
+]
+},
+"a4a7632a5a1b9323": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"error leve en red\nfatal error de memoria\nerror fatal en disco\n",
+"error fatal en disco\n"
+]
+},
+"a4c444c17074a295": {
+"codigos": [
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana/fotos",
+"/home/ana/fotos",
+"/home/ana/fotos/viajes"
+],
+"estado": {},
+"salidas": [
+"",
+"total 4\n-rw-r--r-- 1 ana ana    0 Dec 29 03:31 gato.jpg\n-rw-r--r-- 1 ana ana    0 Dec 29 03:31 sol.jpg\ndrwxr-xr-x 2 ana ana 4096 Dec 29 03:31 viajes\n",
+""
+]
+},
+"a823135df4c427d7": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"plan.sh": {
+"c": "echo plan\n",
+"m": "755",
+"t": "f"
+}
+},
+"salidas": [
+""
+]
+},
+"a9882a2f58c88583": {
+"codigos": [
+1,
+1,
+0,
+0,
+1,
+0,
+0,
+0,
+1,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"find: missing argument to `-maxdepth'\n",
+"find: Expected a positive decimal integer argument to -maxdepth, but got ‘x’\n",
+".\n",
+"",
+"find: Unknown argument to -type: x\n",
+".\n./d\n./d/b.txt\n",
+"./d/b.txt\n",
+"./a.txt\n./d/b.txt\n",
+"find: unknown predicate `-foo'\n",
+"./a.txt\n./d/b.txt\n"
+]
+},
+"a99df1ccd649e12c": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"#!/bin/bash\necho \"Hola, $1\"\n",
+"Hola, Luis\n"
+]
+},
+"aa52218e47600ea7": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {},
+"salidas": []
+},
+"aa5d7e39aa9f7c9b": {
+"codigos": [
+0,
+1
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"gato\ngato\nperro\nperro\nperro\n",
+"uniq: invalid option -- 'l'\nTry 'uniq --help' for more information.\n"
+]
+},
+"ac6a279158aa2586": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"#!/bin/bash\nnombre=\"Ana\"\necho \"Hola, $nombre\"\n",
+"Hola, Ana\n"
+]
+},
+"acd2188c8f655d50": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {},
+"salidas": []
+},
+"acf696adc25a2710": {
+"codigos": [
+0,
+0,
+1,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana/fotos",
+"/home/ana/fotos",
+"/home/ana/fotos",
+"/home/ana/fotos"
+],
+"estado": {},
+"salidas": [
+"",
+"gato.jpg\n",
+"bash: cd: musica: No such file or directory\n",
+"/home/ana/fotos\n"
+]
+},
+"addda5dd547904ba": {
+"codigos": [
+1,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"cp: cannot stat '.jpg': No such file or directory\n",
+""
+]
+},
+"afa6b52fae588448": {
+"codigos": [
+0,
+0,
+1
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"fotos  notas.txt\n",
+"",
+"bash: cd: fotos: No such file or directory\n"
+]
+},
+"b005d33d12f3fc30": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"foto.jpg  lista.txt  notas.txt\n",
+"lista.txt\nnotas.txt\n"
+]
+},
+"b078ae75ff9a319e": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"pwd\n"
+]
+},
+"b119d8c57f39f7d1": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"lunes/plan.txt": null
+},
+"salidas": []
+},
+"b12c702f59a9163a": {
+"codigos": [
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana/copia",
+"/home/ana/copia"
+],
+"estado": {
+"copia/fotos/gato.jpg": {
+"c": "",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": [
+"",
+"",
+""
+]
+},
+"b1e6a8eebccf0171": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"diario.txt": {
+"c": "querido diario\n",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": []
+},
+"b1fd6fd686eaf0de": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {},
+"salidas": []
+},
+"b226c600763f54e3": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"fotos": {
+"c": null,
+"m": "644",
+"t": "d"
+}
+},
+"salidas": []
+},
+"b251b53047ed7173": {
+"codigos": [
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"borrador.txt  informe.txt\n",
+"",
+"informe.txt\n"
+]
+},
+"b44ea4cb9b0c4276": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"plan.sh": {
+"c": "echo plan\n",
+"m": "745",
+"t": "f"
+}
+},
+"salidas": [
+""
+]
+},
+"b4c90764b40f8b2c": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"fotos  notas.txt  prueba.sh\n",
+"no\n"
+]
+},
+"b54a646a19252ca6": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"quien.txt": {
+"c": "Soy ana\n",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": [
+""
+]
+},
+"b6d1ca4b31f06294": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"pan blanco\nleche\npan dulce\n",
+"1:pan blanco\n3:pan dulce\n"
+]
+},
+"b71515937aea2bcd": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"Luis vive en Puebla\n"
+]
+},
+"b7aa54598aee496b": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana/servidor",
+"cwds": [
+"/home/ana/servidor"
+],
+"estado": {},
+"salidas": [
+"12 registro.log\n"
+]
+},
+"b7b84b01bd8ecec6": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"total 8\ndrwxr-xr-x 2 ana ana 4096 Dec 29 03:07 fotos\n-rw-r--r-- 1 ana ana   11 Dec 29 03:07 notas\n"
+]
+},
+"b7eb1a23db1f2d90": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"respaldo.sh": {
+"c": "echo \"Respaldo listo\"\n",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": []
+},
+"b88dd53540eb9531": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana/respaldo"
+],
+"estado": {
+"respaldo/respaldo": null
+},
+"salidas": [
+"bash: cd: respaldo: No such file or directory\n",
+""
+]
+},
+"b892df6acbd3dac9": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {},
+"salidas": []
+},
+"b8bd4fb1ea1a998b": {
+"codigos": [
+126,
+0,
+0,
+126
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"bash: ./hola.sh: Permission denied\n",
+"Hola\n",
+"",
+"bash: ./hola.sh: Permission denied\n"
+]
+},
+"b8d1e83b95326611": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"hola.sh": {
+"c": "#!/bin/bash\necho \"Hola\"\n",
+"m": "644",
+"t": "f"
+}
+},
+"salidas": []
+},
+"b8f2cfc90264eeba": {
+"codigos": [
+1
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"mkdir: cannot create directory ‘viajes/playa’: No such file or directory\n"
+]
+},
+"b94a93d890a1e93b": {
+"codigos": [
+1
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+""
+]
+},
+"ba47074e40c3d3aa": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"datos.tmp": {
+"c": "",
+"m": "744",
+"t": "f"
+},
+"foto.jpg": {
+"c": "",
+"m": "744",
+"t": "f"
+},
+"notas.txt": {
+"c": "hola\n",
+"m": "744",
+"t": "f"
+},
+"prueba.tmp": {
+"c": "",
+"m": "744",
+"t": "f"
+},
+"viejo.tmp": {
+"c": "",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": []
+},
+"bb17621feb0c0fbb": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"/home/ana\n"
+]
+},
+"bc3db3e3d4e03e2c": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"lista.txt": {
+"c": "pan\n",
+"m": "644",
+"t": "f"
+},
+"notas.txt": {
+"c": "hola\n",
+"m": "644",
+"t": "f"
+},
+"viejo/notas.txt": null
+},
+"salidas": []
+},
+"bd8b95c1a585f9a3": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {},
+"salidas": []
+},
+"bdfb641891e85247": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"plan.sh": {
+"c": "echo plan\n",
+"m": "745",
+"t": "f"
+}
+},
+"salidas": [
+""
+]
+},
+"bdfe65dcdac8d718": {
+"codigos": [
+0,
+0,
+1
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana/musica",
+"/home/ana/musica"
+],
+"estado": {},
+"salidas": [
+"fotos  musica\n",
+"",
+"bash: cd: fotos: No such file or directory\n"
+]
+},
+"be5240c8a254ce50": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"3 lista.txt\n",
+"3\n"
+]
+},
+"be6eaffcae3e9f98": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"fotos  musica  notas.txt\n"
+]
+},
+"beb654db63d21576": {
+"codigos": [
+127
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"bash: print: command not found\n"
+]
+},
+"bf404c8085923253": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"privado": {
+"c": null,
+"m": "755",
+"t": "d"
+}
+},
+"salidas": []
+},
+"bf7462eb274bb14c": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"a.tmp": {
+"c": "",
+"m": "644",
+"t": "f"
+},
+"b.tmp": {
+"c": "",
+"m": "644",
+"t": "f"
+},
+"c.tmp": {
+"c": "",
+"m": "644",
+"t": "f"
+},
+"compras.txt": null,
+"fotos/gato.jpg": {
+"c": "",
+"m": "644",
+"t": "f"
+},
+"horario.pdf": {
+"c": "",
+"m": "644",
+"t": "f"
+},
+"lista.txt": {
+"c": "pan\nleche\n",
+"m": "644",
+"t": "f"
+},
+"notas.txt": {
+"c": "regar las plantas\n",
+"m": "644",
+"t": "f"
+},
+"textos/compras.txt": null,
+"textos/lista.txt": null,
+"textos/notas.txt": null
+},
+"salidas": []
+},
+"c0d47ae33b6bc85d": {
+"codigos": [
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {
+"borradores": null,
+"fotos/gato.jpg": {
+"c": "",
+"m": "744",
+"t": "f"
+},
+"viejo": null
+},
+"salidas": [
+"a.txt  b.txt\n",
+"",
+""
+]
+},
+"c17327e746886abe": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"3\n"
+]
+},
+"c1dc63f84e9fdf24": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"Hola Ana\n"
+]
+},
+"c202eefc4de43217": {
+"codigos": [],
+"cwd0": "/home/ana/expedicion",
+"cwds": [],
+"estado": {},
+"salidas": []
+},
+"c216196ab3d081cc": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"lunes/plan.txt": {
+"c": "Plan de lunes\n",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": [
+"Carpeta lunes lista\n"
+]
+},
+"c253e79645ed6e61": {
+"codigos": [
+1
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"cp: -r not specified; omitting directory 'fotos'\n"
+]
+},
+"c257e98668faaf31": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"notas.txt": {
+"c": "hola\n",
+"m": "744",
+"t": "f"
+},
+"pruebas": null,
+"viejo.txt": null
+},
+"salidas": [
+""
+]
+},
+"c2b747a65fa1d1d5": {
+"codigos": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+2,
+1,
+0,
+0,
+0,
+0,
+2,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"cafe\nleche\nleche\npan\npan\npan\n",
+"pan\npan\npan\nleche\nleche\ncafe\n",
+"10\n100\n2\n9\n",
+"2\n9\n10\n100\n",
+"100\n10\n9\n2\n",
+"cafe\nleche\npan\n",
+"pan\nleche\npan\ncafe\nleche\npan\n",
+"cafe\nleche\npan\n",
+"      1 cafe\n      2 leche\n      3 pan\n",
+"      3 pan\n      2 leche\n      1 cafe\n",
+"leche\npan\n",
+"sort: cannot read: nada: No such file or directory\n",
+"uniq: nada: No such file or directory\n",
+"      4 pan\n",
+"      1 pan\n      1 leche\n      1 pan\n      1 cafe\n      1 leche\n      1 pan\n",
+"100\n",
+"cafe\n",
+"sort: invalid option -- 'x'\nTry 'sort --help' for more information.\n",
+"4\n"
+]
+},
+"c3079599eb6c9293": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"notas.txt": {
+"c": "hola\n",
+"m": "744",
+"t": "f"
+},
+"pruebas": null,
+"viejo.txt": null
+},
+"salidas": [
+""
+]
+},
+"c38bdacd39e5e9d5": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana/fotos/viajes",
+"cwds": [
+"/home/ana/musica/rock"
+],
+"estado": {},
+"salidas": [
+""
+]
+},
+"c4641a9f1f658180": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"INFO inicio\nERROR disco lleno\nINFO respaldo\nERROR sin red\n",
+""
+]
+},
+"c50d33bad930c46d": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"drwxr-x--- 2 ana ana 4096 Dec 29 04:06 musica\n"
+]
+},
+"c5133bc6c567fd54": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {},
+"salidas": []
+},
+"c6db12a33210dacd": {
+"codigos": [
+0,
+0,
+0,
+0,
+0,
+0,
+1,
+1,
+0,
+0,
+1,
+1,
+0,
+0,
+0,
+0,
+0,
+1,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"",
+"apuntes.txt  docs  fotos  lista.txt  numeros.txt  registro.log  vacia\n",
+"",
+"apuntes.txt  gato.jpg  perro.jpg\n",
+"",
+"docs  imagenes  lista.txt  numeros.txt  registro.log  vacia\n",
+"mv: cannot stat 'nada': No such file or directory\n",
+"mv: missing destination file operand after 'lista.txt'\nTry 'mv --help' for more information.\n",
+"",
+"apuntes.txt  docs  gato.jpg  perro.jpg\n",
+"mv: cannot move 'imagenes' to a subdirectory of itself, 'imagenes/x'\n",
+"mv: 'lista.txt' and 'lista.txt' are the same file\n",
+"",
+"lista.txt  numeros.txt\n",
+"imagenes  registro.log  vacia\n",
+"",
+"imagenes  lista.txt  registro.log  vacia\n",
+"mv: cannot move 'registro.log' to 'nada/x': No such file or directory\n",
+"",
+"numeros.txt  registro.log\n"
+]
+},
+"c74da355d0447aee": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"Estoy en /home/ana\n"
+]
+},
+"c7524a7d093721dd": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"mi lista.txt": null,
+"mi_lista.txt": {
+"c": "pan\nleche\n",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": [
+""
+]
+},
+"c753d8ae77dde4fd": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"notas.txt\n"
+]
+},
+"c76efb5219cf9a96": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"pan dulce\nleche\nhuevo\n",
+"3 lista.txt\n"
+]
+},
+"c7ce3953f5b4d06a": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"ahorros.txt": {
+"c": "meta: 5000\n",
+"m": "700",
+"t": "f"
+}
+},
+"salidas": [
+""
+]
+},
+"c7fc7e5e33445825": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"viajes": null,
+"viajes/plan.txt": null
+},
+"salidas": []
+},
+"c883a21b9ddf9170": {
+"codigos": [
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"",
+"",
+"gato.jpg  playa  viajes\n"
+]
+},
+"c944e0c62fb116cf": {
+"codigos": [
+0,
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana/fotos",
+"/home/ana/fotos/viajes",
+"/home/ana",
+"/home"
+],
+"estado": {},
+"salidas": [
+"",
+"",
+"",
+""
+]
+},
+"c94a929614a3280f": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"foto.jpg  lista.txt  notas.txt\n",
+".txt\n"
+]
+},
+"c9e51363e0c0ab99": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"gato\ngato\nperro\nperro\nperro\n",
+"      2 gato\n      3 perro\n"
+]
+},
+"ca32342b473c3bb1": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"ahorros.txt": {
+"c": "meta: 5000\n",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": []
+},
+"cab99b053fee1260": {
+"codigos": [
+0,
+0,
+127,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"#!/bin/bash\necho \"Hola\"\n",
+"Hola\n",
+"bash: hola.sh: command not found\n",
+"Hola\n"
+]
+},
+"cb0677578fe4f142": {
+"codigos": [
+126,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"bash: ./hola.sh: Permission denied\n",
+"Hola\n"
+]
+},
+"cbb133620613904c": {
+"codigos": [],
+"cwd0": "/home/ana/fotos",
+"cwds": [],
+"estado": {},
+"salidas": []
+},
+"cc29a8c1e5e383df": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {},
+"salidas": []
+},
+"cc2b518d447bfb0d": {
+"codigos": [
+1
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"bien.txt": {
+"c": "hola\n",
+"m": "744",
+"t": "f"
+},
+"mal.txt": {
+"c": "cat: nada: No such file or directory\n",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": [
+""
+]
+},
+"cce587c9f4ece229": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"a.tmp": {
+"c": "",
+"m": "644",
+"t": "f"
+},
+"b.tmp": {
+"c": "",
+"m": "644",
+"t": "f"
+},
+"c.tmp": {
+"c": "",
+"m": "644",
+"t": "f"
+},
+"fotos/gato.jpg": {
+"c": "",
+"m": "644",
+"t": "f"
+},
+"fotos/perro.jpg": {
+"c": "",
+"m": "644",
+"t": "f"
+},
+"fotos/playa.jpg": {
+"c": "",
+"m": "644",
+"t": "f"
+},
+"horario.pdf": {
+"c": "",
+"m": "644",
+"t": "f"
+},
+"textos/compras.txt": {
+"c": "pan\nleche\n",
+"m": "644",
+"t": "f"
+},
+"textos/notas.txt": {
+"c": "regar las plantas\n",
+"m": "644",
+"t": "f"
+}
+},
+"salidas": []
+},
+"cd3fef0a30255ae2": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"",
+"Hola, Ana\n"
+]
+},
+"cdab8ce69c562578": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"proyecto.tar.gz": null
+},
+"salidas": []
+},
+"cde0ebe4b81e62f6": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"",
+"lunes.txt\n"
+]
+},
+"ce1fb285a4357355": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"ahorros.txt": {
+"c": "meta: 5000\n",
+"m": "644",
+"t": "f"
+}
+},
+"salidas": []
+},
+"ce9c206f7f7e4108": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana/respaldo"
+],
+"estado": {},
+"salidas": [
+"bash: cd: respaldo: No such file or directory\n",
+""
+]
+},
+"d0172dbd1563814c": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"contenido.txt": {
+"c": "viejo.jpg\n",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": []
+},
+"d0469c37cb5a8ac7": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"",
+"notas.txt\n"
+]
+},
+"d0c65ef257e5e739": {
+"codigos": [],
+"cwd0": "/home/ana/expedicion/cueva/tesoro",
+"cwds": [],
+"estado": {},
+"salidas": []
+},
+"d0dca70406444354": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+""
+]
+},
+"d0debb255e1e5036": {
+"codigos": [
+126,
+1
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"bash: ./hola.sh: Permission denied\n",
+"chmod: missing operand after ‘hola.sh’\nTry 'chmod --help' for more information.\n"
+]
+},
+"d10061f5c2763309": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"musica": {
+"c": null,
+"m": "755",
+"t": "d"
+},
+"musica.tar.gz": null
+},
+"salidas": []
+},
+"d125ce1f9dc83cf0": {
+"codigos": [
+0,
+0,
+0,
+0
+],
+"cwd0": "/home/ana/expedicion",
+"cwds": [
+"/home/ana/expedicion",
+"/home/ana/expedicion",
+"/home/ana/expedicion/cueva/tesoro",
+"/home/ana/expedicion/cueva/tesoro"
+],
+"estado": {},
+"salidas": [
+"campamento  cueva  mapa.txt  rio\n",
+"eco.txt  tesoro\n",
+"",
+"cofre.txt\n"
+]
+},
+"d1467cdb5048245b": {
+"codigos": [],
+"cwd0": "/home/ana/servidor",
+"cwds": [],
+"estado": {},
+"salidas": []
+},
+"d196cf49faaf2323": {
+"codigos": [
+0,
+0,
+0,
+1,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+1,
+0,
+1,
+1,
+2,
+1,
+1,
+1,
+1,
+1,
+2,
+1,
+2,
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"cd is a shell builtin\n",
+"if is a shell keyword\n",
+"echo is a shell builtin\npwd is a shell builtin\nkill is a shell builtin\ntest is a shell builtin\ntrue is a shell builtin\n",
+"bash: type: nada: not found\n",
+"ls is /usr/bin/ls\n",
+"",
+"ls is hashed (/usr/bin/ls)\n",
+"a\nhead is /usr/bin/head\n",
+"cat is hashed (/usr/bin/cat)\n",
+"",
+"",
+"alias x='1'\n",
+"alias x='1'\n",
+"bash: alias: nada: not found\n",
+"",
+"bash: alias: x: not found\n",
+"bash: unalias: x: not found\n",
+"unalias: usage: unalias [-a] name [name ...]\n",
+"bash: alias: `a/b': invalid alias name\n",
+"bash: help: no help topics match `nada'.  Try `help help' or `man -k nada' or `info nada'.\n",
+"bash: logout: not login shell: use `exit'\n",
+"bash: kill: abc: arguments must be process or job IDs\n",
+"bash: kill: %7: no such job\n",
+"kill: usage: kill [-s sigspec | -n signum | -sigspec] pid | jobspec ... or kill -l [sigspec]\n",
+"bash: history: pwd: numeric argument required\n",
+"bash: history: -x: invalid option\nhistory: usage: history [-c] [-d offset] [n] or history -anrw [filename] or history -ps arg [arg...]\n",
+"\n",
+"a#b\n",
+"uno\n"
+]
+},
+"d2fb82b86a074bc1": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"cd": null,
+"touch": null,
+"viajes/2024/playa": null
+},
+"salidas": []
+},
+"d3e663720f6b7925": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"diario.txt": {
+"c": "querido diario\n",
+"m": "700",
+"t": "f"
+}
+},
+"salidas": [
+""
+]
+},
+"d4badb9b2443a46a": {
+"codigos": [
+1
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"cat: nada: No such file or directory\n"
+]
+},
+"d5d9b03f59489c68": {
+"codigos": [],
+"cwd0": "/home/ana/musica/rock",
+"cwds": [],
+"estado": {},
+"salidas": []
+},
+"d7006bc75440169f": {
+"codigos": [
+0,
+0,
+0,
+0,
+2,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"/home/ana/fotos\ngato.jpg\n",
+"/home/ana/docs\n",
+"x=/home/ana/fotos\n",
+"/home/ana/bin:/home/ana/x\n",
+"~/fotos\nls: cannot access '~/fotos': No such file or directory\n",
+"/home/ana /home/ana/a a~ =~\n",
+"bash: fotos/../x: No such file or directory\nfin\n"
+]
+},
+"d87dea9f55abe84c": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {
+"proyecto.tar.gz": {
+"c": "\u001f�\b\u0000\u0000\u0000\u0000\u0000\u0000\u0003���\n�0\u0018��\u001d{\u0015^Am���Y*\u0011�\u001bӨ�>=0�\u0010�FD�s����>�\u0016������\"\u001d9�����t�:\u0017B�Ri[\u0014�JHUXeEn\u0012fz�\f��y.��o\u000e��zok�����\\�\u001boc�7悭�����[���F�2A�\u000f�;\u0004W�|6��ctg7dq>�\u001a�};\u001a\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000�\r\u000f2H/^\u0000(\u0000\u0000",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": [
+"",
+"proyecto/\nproyecto/plan.txt\n"
+]
+},
+"d8b6a605821b0b1f": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"hola.sh": {
+"c": "#!/bin/bash\necho \"Hola\"\n",
+"m": "755",
+"t": "f"
+}
+},
+"salidas": [
+"Hola\n"
+]
+},
+"d96c8910e1166fa5": {
+"codigos": [
+0,
+1,
+0,
+0,
+0,
+0,
+1,
+0,
+1,
+0,
+1,
+1,
+1,
+0,
+0,
+0,
+0,
+1,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"",
+"cp: cannot copy a directory, '.', into itself, 'respaldo/.'\n",
+"respaldo:\na.txt  d  respaldo\n\nrespaldo/d:\nb.txt  sub\n\nrespaldo/d/sub:\nc.txt\n\nrespaldo/respaldo:\n",
+"",
+"e:\nb.txt  sub\n\ne/sub:\nc.txt\n",
+".  ..  b.txt  sub\n",
+"cp: cannot copy a directory, 'd', into itself, 'd/sub/x'\n",
+"",
+"mv: cannot move 'd/.' to 'x': Device or resource busy\n",
+"a.txt  d  e  r2  respaldo\n",
+"cp: 'd' and './d' are the same file\n",
+"mv: 'd' and './d' are the same file\n",
+"cp: 'a.txt' and './a.txt' are the same file\n",
+"cp: cannot copy a directory, 'm', into itself, 'm/n/m'\nm:\nn\n\nm/n:\nm\n\nm/n/m:\nn\n\nm/n/m/n:\n",
+"",
+"a.txt  d  e  m  r2  respaldo  sub\n",
+"a.txt  c.txt  d  e  m  r2  respaldo  sub  x\n",
+"mv: cannot move 'e/.' to 'r2/.': Device or resource busy\n",
+"b.txt  sub\n"
+]
+},
+"d987579884f46b4d": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"fotos  notas.txt  prueba.sh\n",
+"si\n"
+]
+},
+"d9aa9ff9123be3a2": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"bien.txt": null,
+"mal.txt": null
+},
+"salidas": []
+},
+"d9e58d39715ad517": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana/servidor",
+"cwds": [
+"/home/ana/servidor"
+],
+"estado": {},
+"salidas": [
+"01:17 INFO reintento\n01:18 ERROR respaldo fallido\n01:19 ERROR servidor detenido\n"
+]
+},
+"d9fbd6794ebd3304": {
+"codigos": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana/canción",
+"/home/ana/José María"
+],
+"estado": {},
+"salidas": [
+"'José María'  'año nuevo'   canción  'cara 🙂.txt'   niño.txt\n",
+"total 20\ndrwxr-xr-x 2 ana ana 4096 Dec 29 20:35 'José María'\ndrwxr-xr-x 2 ana ana 4096 Dec 29 20:35 'año nuevo'\ndrwxr-xr-x 2 ana ana 4096 Dec 29 20:35  canción\n-rw-r--r-- 1 ana ana   10 Dec 29 20:35 'cara 🙂.txt'\n-rw-r--r-- 1 ana ana    5 Dec 29 20:35  niño.txt\n",
+"'José María/'  'año nuevo/'   canción/\n",
+"José María\naño nuevo\ncanción\ncara 🙂.txt\nniño.txt\n",
+"José María año nuevo canción cara 🙂.txt niño.txt\n",
+"'José María'\n'año nuevo'\ncanción\n'cara 🙂.txt'\nniño.txt\n",
+"10 cara 🙂.txt\n",
+"7 cara 🙂.txt\n",
+"/home/ana/canción\n",
+"/home/ana/José María\n"
+]
+},
+"da17d9cabbc0a06a": {
+"codigos": [
+0,
+1,
+0,
+0,
+0,
+0,
+1,
+0,
+1,
+0,
+1,
+1,
+1,
+0,
+0,
+0,
+0,
+1,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"",
+"cp: cannot copy a directory, '.', into itself, 'respaldo/.'\n",
+"respaldo:\na.txt  d  respaldo\n\nrespaldo/d:\nb.txt  sub\n\nrespaldo/d/sub:\nc.txt\n\nrespaldo/respaldo:\n",
+"",
+"e:\nb.txt  sub\n\ne/sub:\nc.txt\n",
+".  ..  b.txt  sub\n",
+"cp: cannot copy a directory, 'd', into itself, 'd/sub/x'\n",
+"d:\nb.txt  sub\n\nd/sub:\nc.txt  x\n\nd/sub/x:\nsub\n\nd/sub/x/sub:\nc.txt\n",
+"mv: cannot move 'd/.' to 'x': Device or resource busy\n",
+"a.txt  d  e  r2  respaldo\n",
+"cp: 'd' and './d' are the same file\n",
+"mv: 'd' and './d' are the same file\n",
+"cp: 'a.txt' and './a.txt' are the same file\n",
+"cp: cannot copy a directory, 'm', into itself, 'm/n/m'\nm:\nn\n\nm/n:\nm\n\nm/n/m:\nn\n\nm/n/m/n:\n",
+"",
+"a.txt  d  e  m  r2  respaldo  sub\n",
+"a.txt  c.txt  d  e  m  r2  respaldo  sub  x\n",
+"mv: cannot move 'e/.' to 'r2/.': Device or resource busy\n",
+"b.txt  sub\n"
+]
+},
+"dbd531888a8a47a3": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana/fotos/viajes",
+"cwds": [
+"/home/ana/fotos"
+],
+"estado": {},
+"salidas": [
+""
+]
+},
+"dc070c90cfadc47a": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"",
+"cafe\n"
+]
+},
+"de2b0320bafc375a": {
+"codigos": [
+1
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"cat: factura.pdf: No such file or directory\n"
+]
+},
+"de41682b93f73937": {
+"codigos": [
+1
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"todo.txt": {
+"c": "hola\ncat: nada: No such file or directory\n",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": [
+""
+]
+},
+"de7e0f8053f16eeb": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"compras.txt": null,
+"lista.txt": {
+"c": "pan\nleche\n",
+"m": "744",
+"t": "f"
+},
+"notas.txt": {
+"c": "regar las plantas\n",
+"m": "744",
+"t": "f"
+},
+"textos/compras.txt": null,
+"textos/lista.txt": null,
+"textos/notas.txt": null
+},
+"salidas": []
+},
+"de7faa1e51ec899a": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana/fotos",
+"cwds": [
+"/home/ana/fotos"
+],
+"estado": {},
+"salidas": [
+""
+]
+},
+"df1300085e46ea57": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"echo": null,
+"musica": {
+"c": null,
+"m": "755",
+"t": "d"
+},
+"videos": {
+"c": null,
+"m": "755",
+"t": "d"
+},
+"y": null
+},
+"salidas": [
+""
+]
+},
+"df3ed4d5f24ce6f1": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"fotos/gato.jpg": {
+"c": "",
+"m": "644",
+"t": "f"
+},
+"fotos/perro.jpg": {
+"c": "",
+"m": "644",
+"t": "f"
+},
+"fotos/playa.jpg": {
+"c": "",
+"m": "644",
+"t": "f"
+},
+"respaldo/gato.jpg": null,
+"respaldo/perro.jpg": null,
+"respaldo/playa.jpg": null
+},
+"salidas": []
+},
+"e05b18ec14f456ff": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana/fotos/viajes",
+"cwds": [
+"/home/ana/musica",
+"/home/ana/musica"
+],
+"estado": {},
+"salidas": [
+"",
+"/home/ana/musica\n"
+]
+},
+"e0a6b794e8e43059": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"",
+""
+]
+},
+"e105104658a80878": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {
+"fotos": {
+"c": null,
+"m": "755",
+"t": "d"
+},
+"textos": {
+"c": null,
+"m": "755",
+"t": "d"
+},
+"y": null
+},
+"salidas": [
+"a.tmp  c.tmp     horario.pdf  notas.txt  playa.jpg\nb.tmp  gato.jpg  lista.txt    perro.jpg\n",
+""
+]
+},
+"e14f3fa535f1e538": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana/fotos/viajes",
+"cwds": [
+"/home/ana/fotos/viajes"
+],
+"estado": {},
+"salidas": [
+"/home/ana/fotos/viajes\n"
+]
+},
+"e3243a0cb4464469": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {},
+"salidas": []
+},
+"e39fb82896dbf92b": {
+"codigos": [
+0,
+0,
+0,
+0,
+0,
+0,
+127,
+126,
+0,
+0,
+127,
+0,
+0,
+0,
+0,
+0,
+126,
+0,
+127,
+0,
+0,
+0,
+0,
+0,
+126,
+0,
+0,
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana/fotos"
+],
+"estado": {},
+"salidas": [
+"Hola desde un script\n",
+"Hola, Ana\nArgumentos: 1\n",
+"Hola, \nArgumentos: 0\n",
+"Hola, Ana\nArgumentos: 2\n",
+"uno\nmalo.sh: line 2: foo: command not found\ntres\n",
+"0\n",
+"bash: hola.sh: command not found\n",
+"bash: ./hola.sh: Permission denied\n",
+"",
+"Hola desde un script\n",
+"bash: nada.sh: No such file or directory\n",
+"Archivo: a.txt\nArchivo: b.txt\nArchivo: notas.txt\nhay fotos\n",
+"vuelta 1\nvuelta 2\nvuelta 3\nlisto\n",
+"[]\n",
+"[Luis]\n",
+"#!/bin/bash\necho \"Hola desde un script\"\n",
+"fotos: fotos: Is a directory\n",
+"Hola desde un script\n",
+"bash: ./nada.sh: No such file or directory\n",
+"Carpeta lista\nhoy.txt\n",
+"mkdir: cannot create directory ‘trabajo’: File exists\nCarpeta lista\n",
+"antes\ncodigo 3\n",
+"Hola, Ana Maria\nArgumentos: 1\n",
+"uno-dos-tres (3)\ntodos: uno dos tres\nyo: args.sh\n",
+"bash: ./fotos: Is a directory\n",
+"notas.txt es un archivo\n",
+"nada no existe\n",
+"fotos es una carpeta\n",
+"/home/ana/fotos\n/home/ana\n",
+"/home/ana/fotos\n/home/ana/fotos\n"
+]
+},
+"e437915c59d9db92": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"trabajo/plan.txt": null
+},
+"salidas": []
+},
+"e4857f24f1311f72": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"gato.jpg  lista.txt  notas.txt\n",
+"lista.txt  notas.txt\n"
+]
+},
+"e4b94dee2ed3b33a": {
+"codigos": [
+0,
+0,
+127,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"",
+"",
+"bash: edad: command not found\n",
+"Hola a todos desde Puebla\n"
+]
+},
+"e4dccfe0989baaa3": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"fotos": {
+"c": null,
+"m": "755",
+"t": "d"
+}
+},
+"salidas": [
+""
+]
+},
+"e58c2654d885bd87": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"100\n30\n15\n7\n"
+]
+},
+"e6cb63c6fa116c94": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"tareas.txt": {
+"c": "lavar ropa\n",
+"m": "777",
+"t": "f"
+}
+},
+"salidas": []
+},
+"e7038990fd5c0605": {
+"codigos": [
+0,
+2
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"fotos  notas.txt\n",
+"ls: cannot access 'a': No such file or directory\n"
+]
+},
+"e73852d35f528c95": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {
+"privado": {
+"c": null,
+"m": "700",
+"t": "d"
+}
+},
+"salidas": [
+"",
+"drwx------ 2 ana ana 4096 Dec 29 04:06 privado\n"
+]
+},
+"e7593c3cd3afcbfd": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana/fotos",
+"cwds": [
+"/home/ana/fotos",
+"/home/ana/fotos"
+],
+"estado": {},
+"salidas": [
+"gato.jpg  sol.jpg\n",
+".  ..  gato.jpg  sol.jpg\n"
+]
+},
+"e7818c50f726b99d": {
+"codigos": [
+0,
+0,
+0,
+0,
+0,
+0,
+1,
+1,
+1,
+1,
+1,
+0,
+0,
+0,
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana/a/b",
+"/home/ana/a/b",
+"/home/ana/a/b",
+"/home/ana/a/b",
+"/home/ana/a/b",
+"/home/ana/a/b",
+"/home/ana/a/b",
+"/home/ana/a/b",
+"/home/ana/a/b",
+"/home/ana/a/b",
+"/home/ana/a/b/..",
+"/home/ana/a/b/..",
+"/home",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"",
+"",
+"",
+"/home/ana/a/b\n",
+"",
+"total 0\n",
+"touch: cannot touch 'x': No such file or directory\n",
+"mkdir: cannot create directory ‘y’: No such file or directory\n",
+"mkdir: cannot create directory ‘y’: No such file or directory\n",
+"bash: z: No such file or directory\n",
+"cat: z: No such file or directory\n",
+"cd: error retrieving current directory: getcwd: cannot access parent directories: No such file or directory\n",
+"/home/ana/a/b/..\n",
+"",
+"",
+"/home/ana\n",
+"/home/ana/t\n/home/ana\n"
+]
+},
+"e9050ae4dda42c7b": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"musica": null,
+"videos": null
+},
+"salidas": []
+},
+"e93b80d7d082e73d": {
+"codigos": [
+0,
+0,
+0,
+1,
+1,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+127,
+127,
+127,
+0,
+127,
+0,
+0,
+0,
+127,
+126,
+126,
+127,
+126,
+0,
+0,
+2,
+2,
+2,
+2,
+2,
+2
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana/fotos",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"ana\n",
+"ana\n",
+"/usr/bin/ls\n",
+"",
+"",
+"",
+"notas.txt\n",
+"1\n2\n3\n",
+"2\n3\n4\n",
+"huevo\nleche\npan\n",
+"hola\n",
+"a\nb\n",
+"bash: foo: command not found\n",
+"bash: ls-l: command not found\n",
+"bash: Ls: command not found\n",
+"/home/ana\n",
+"bash: PWD: command not found\n",
+"/home/ana\n",
+"/home/ana/fotos\n/home/ana\n",
+"0\n",
+"bash: notas.txt: command not found\n",
+"bash: ./notas.txt: Permission denied\n",
+"bash: /home/ana/notas.txt: Permission denied\n",
+"bash: fotos: command not found\n",
+"bash: ./fotos: Is a directory\n",
+"      1       1       5\n",
+"docs  fotos  lista.txt  notas.txt  numeros.txt  registro.log  vacia\n/home/ana\n",
+"bash: syntax error near unexpected token `;'\n",
+"bash: syntax error: unexpected end of file\n",
+"bash: syntax error near unexpected token `|'\n",
+"bash: syntax error near unexpected token `a'\n",
+"bash: syntax error: unexpected end of file\n",
+"bash: syntax error near unexpected token `;'\n"
+]
+},
+"e95a8d4a86516cb3": {
+"codigos": [
+0,
+0,
+127,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+".  ..  fotos  notas.txt\n",
+"total 0\n",
+"bash: ls-l: command not found\n",
+"total 16\ndrwxr-xr-x 3 ana ana 4096 Dec 29 03:03 .\ndrwxr-xr-x 3 ana ana 4096 Dec 29 03:03 ..\ndrwxr-xr-x 2 ana ana 4096 Dec 29 03:03 fotos\n-rw-r--r-- 1 ana ana   10 Dec 29 03:03 notas.txt\n"
+]
+},
+"e95b1b4e221829ff": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"",
+"-rw-r--r-x 1 ana ana 17 Dec 29 03:07 hola.sh\n"
+]
+},
+"e974b0d7ce49f8c3": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+""
+]
+},
+"e97e82cfa1315565": {
+"codigos": [
+1
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"todo.txt": {
+"c": "hola\ncat: nada: No such file or directory\n",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": [
+""
+]
+},
+"e9dbb78b9ae30e61": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"",
+"notas.txt\n"
+]
+},
+"e9e8d39eef71bac8": {
+"codigos": [],
+"cwd0": "/home/ana/fotos/viajes",
+"cwds": [],
+"estado": {},
+"salidas": []
+},
+"ea62eae099dd1631": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"foto.jpg  lista.txt  notas.txt\n",
+"txt\n"
+]
+},
+"ea6f9c50006052ee": {
+"codigos": [
+1
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"todo.txt": {
+"c": "hola\ncat: nada: No such file or directory\n",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": [
+""
+]
+},
+"eaa9aec0dd7796b4": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {
+"notas.txt": null,
+"viejo/notas.txt": {
+"c": "hola\n",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": [
+"notas.txt  viejo\n",
+""
+]
+},
+"eaba9fa93bbb9f83": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"notas.txt  revisa.sh\n",
+"No hay lista\n"
+]
+},
+"eae584b83d52a3b1": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {
+"respaldo.sh": {
+"c": "echo \"Respaldo listo\"\n",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": [
+"",
+"Respaldo listo\n"
+]
+},
+"eb3464782adc0467": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"fotos  notas.txt  prueba.sh\n",
+"no\n"
+]
+},
+"eccecf24d53e1a10": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {},
+"salidas": []
+},
+"ece3d75964040170": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"diario.txt": {
+"c": "querido diario\n",
+"m": "600",
+"t": "f"
+}
+},
+"salidas": [
+""
+]
+},
+"edd2e8e353b2669e": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"cd": null,
+"touch": null,
+"viajes/2024/playa": {
+"c": null,
+"m": "755",
+"t": "d"
+}
+},
+"salidas": [
+""
+]
+},
+"ef521a844a6c0141": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"fotos": null,
+"textos": null,
+"y": null
+},
+"salidas": []
+},
+"f0bedc0c0808f356": {
+"codigos": [
+0,
+1,
+1
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"INFO inicio\nERROR disco lleno\nError de red\n",
+"",
+"0\n"
+]
+},
+"f0c046b1ea12278e": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {},
+"salidas": []
+},
+"f0c8a3682559c0cf": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"quien.txt": {
+"c": "Soy ana\n",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": [
+""
+]
+},
+"f1d2579fd43a8986": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+""
+]
+},
+"f28f80a8e5c80d1c": {
+"codigos": [
+1
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"todo.txt": {
+"c": "hola\ncat: nada: No such file or directory\n",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": [
+""
+]
+},
+"f2a81257a79b2ab1": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {
+"trabajo/plan.txt": {
+"c": "",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": [
+"Carpeta lista\n",
+"plan.txt\n"
+]
+},
+"f395d06f4f970c52": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {
+"secreto.txt": {
+"c": "el regalo es una bici\n",
+"m": "400",
+"t": "f"
+}
+},
+"salidas": [
+"",
+"el regalo es una bici\n"
+]
+},
+"f46d2901fc6b3e34": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"fotos/gato.jpg": {
+"c": "",
+"m": "744",
+"t": "f"
+},
+"fotos/perro.jpg": {
+"c": "",
+"m": "744",
+"t": "f"
+},
+"respaldo/gato.jpg": {
+"c": "",
+"m": "744",
+"t": "f"
+},
+"respaldo/perro.jpg": {
+"c": "",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": [
+""
+]
+},
+"f49e936e05ac1fd4": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"bash: cd: basura: No such file or directory\n",
+""
+]
+},
+"f49ed7393a25513c": {
+"codigos": [
+0,
+0,
+0,
+1
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"",
+"",
+"gato.jpg\n",
+"bash: cd: notas.txt: Not a directory\n"
+]
+},
+"f55e4cacd703d46e": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"08:00 inicio\n08:05 entra ana\n08:09 copia lista\n08:12 falla la red\n",
+"08:09 copia lista\n08:12 falla la red\n"
+]
+},
+"f59626e287566bcf": {
+"codigos": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+127,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"hola\n",
+"hola mundo\n",
+"hola    mundo\n",
+"hola\n",
+"",
+"Ana\n",
+"Hola, Ana\n",
+"Hola, $nombre\n",
+"Hola,Ana.\n",
+"Anas\n",
+"bash: nombre: command not found\n",
+"127\n",
+"/home/ana\n",
+"/home/ana\n",
+"ana\n",
+"/home/ana\n",
+"Hay 7 cosas\n",
+"\n",
+"a b c\n",
+"$HOME\n",
+"comillas \"dobles\"\n",
+"docs fotos lista.txt notas.txt numeros.txt registro.log vacia\n",
+"*\n",
+"lista.txt notas.txt numeros.txt\n",
+"fotos/gato.jpg fotos/perro.jpg\n",
+"notas.txt\n",
+"lista.txt notas.txt numeros.txt\n",
+"14\n",
+"10\n",
+"uno\ndos\n",
+"hola\n",
+"/home/ana/fotos\n",
+"~\n",
+"abc\n",
+"Ana tiene 3 notas\n",
+"$(pwd)\n",
+"/home/ana\n",
+"\n",
+"\n",
+"a\nb\n",
+"AnaAna\n",
+"ana@/home/ana\n",
+"[]\n",
+"x\n",
+"dos palabras\ndos palabras\n",
+"*.nada\n",
+"0\n"
+]
+},
+"f5d4c84b9c8008c2": {
+"codigos": [
+127
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"bash: Echo: command not found\n"
+]
+},
+"f6825ed42a4ba3af": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana/fotos",
+"/home/ana/fotos"
+],
+"estado": {},
+"salidas": [
+"",
+"/home/ana/fotos\n"
+]
+},
+"f682ec6e783ccb24": {
+"codigos": [
+0,
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"",
+"",
+"",
+"fotos  respaldo.tar.gz\n"
+]
+},
+"f6aa705a65699a20": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"musica": {
+"c": null,
+"m": "755",
+"t": "d"
+},
+"videos": {
+"c": null,
+"m": "755",
+"t": "d"
+}
+},
+"salidas": [
+""
+]
+},
+"f807dc3a6164a003": {
+"codigos": [
+0,
+0,
+0,
+1
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana/fotos",
+"/home/ana/fotos/viajes",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"",
+"",
+"",
+"bash: cd: viajes: No such file or directory\n"
+]
+},
+"f860029494f128e8": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"",
+"-rwxr-xr-x 1 ana ana 17 Dec 29 03:07 hola.sh\n"
+]
+},
+"f88f3f5d4cff02a9": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"recetas/postres": null,
+"recetas/postres/flan.txt": null
+},
+"salidas": []
+},
+"f89b4a511a0a35fd": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {
+"hola.sh": {
+"c": "echo Hola\n",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": [
+"",
+"Hola\n"
+]
+},
+"f92345d3af2414be": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"diario.txt": {
+"c": "lunes nublado\nmartes soleado\n",
+"m": "744",
+"t": "f"
+}
+},
+"salidas": [
+""
+]
+},
+"f957be4624e39a0f": {
+"codigos": [
+0,
+1,
+0,
+0,
+0,
+0,
+1,
+1,
+0,
+1,
+1,
+1,
+0,
+0,
+0,
+0,
+1,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"",
+"cp: cannot copy a directory, '.', into itself, 'respaldo/.'\n",
+"respaldo:\na.txt  d  respaldo\n\nrespaldo/d:\nb.txt  sub\n\nrespaldo/d/sub:\nc.txt\n\nrespaldo/respaldo:\n",
+"",
+"e:\nb.txt  sub\n\ne/sub:\nc.txt\n",
+".  ..  b.txt  sub\n",
+"cp: cannot copy a directory, 'd', into itself, 'd/sub/x'\n",
+"mv: cannot move 'd/.' to 'x': Device or resource busy\n",
+"a.txt  d  e  r2  respaldo\n",
+"cp: 'd' and './d' are the same file\n",
+"mv: 'd' and './d' are the same file\n",
+"cp: 'a.txt' and './a.txt' are the same file\n",
+"cp: cannot copy a directory, 'm', into itself, 'm/n/m'\nm:\nn\n\nm/n:\nm\n\nm/n/m:\nn\n\nm/n/m/n:\n",
+"",
+"a.txt  d  e  m  r2  respaldo  sub\n",
+"a.txt  c.txt  d  e  m  r2  respaldo  sub  x\n",
+"mv: cannot move 'e/.' to 'r2/.': Device or resource busy\n",
+"b.txt  sub\n"
+]
+},
+"f96bd429e6e00332": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"",
+""
+]
+},
+"f98685bb37225296": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"/home/ana\n"
+]
+},
+"fa21ce4d295d2d31": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"./fotos/PLAYA.JPG\n"
+]
+},
+"fbde5c70b742ad39": {
+"codigos": [
+0,
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"notas.txt  tareas.txt\n",
+"bash: cd: basura: No such file or directory\n",
+""
+]
+},
+"fbf55b8f15707f87": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"drwxr-xr-x 2 ana ana 4096 Dec 29 03:07 fotos\n"
+]
+},
+"fc95da93bd2f25c7": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"",
+"-rw-r--r-- 1 ana ana 5 Dec 29 03:07 nota.txt\n"
+]
+},
+"fd2a6ccf546dbd3b": {
+"codigos": [
+0,
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana",
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"fotos  musica  notas.txt\n",
+"3\n"
+]
+},
+"fdf093de2f91cf66": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {
+"foto.jpg.bak": null,
+"lista.txt": {
+"c": "pan\n",
+"m": "644",
+"t": "f"
+},
+"lista.txt.bak": null,
+"notas.txt": {
+"c": "hola\n",
+"m": "644",
+"t": "f"
+},
+"notas.txt.bak": null,
+"tareas.txt": {
+"c": "lavar\n",
+"m": "644",
+"t": "f"
+},
+"tareas.txt.bak": null
+},
+"salidas": []
+},
+"fe5425cf283c2518": {
+"codigos": [],
+"cwd0": "/home/ana",
+"cwds": [],
+"estado": {},
+"salidas": []
+},
+"fe849def6bd5fe8f": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {},
+"salidas": [
+"drwxr-x--- 2 ana ana 4096 Dec 29 03:09 fotos\n"
+]
+},
+"fee65d2dbcbf82af": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana",
+"cwds": [
+"/home/ana"
+],
+"estado": {
+"hola.sh": {
+"c": "#!/bin/bash\necho \"Hola\"\n",
+"m": "755",
+"t": "f"
+}
+},
+"salidas": [
+"Hola\n"
+]
+},
+"ff901d52bc44eea4": {
+"codigos": [
+0
+],
+"cwd0": "/home/ana/expedicion/cueva/tesoro",
+"cwds": [
+"/home/ana/expedicion/rio"
+],
+"estado": {},
+"salidas": [
+""
+]
+}
+}

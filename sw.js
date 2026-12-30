@@ -1,7 +1,7 @@
 // Paso a Py sin conexión. Guarda la app completa en el dispositivo la primera vez que se abre
 // con internet; después responde desde esa copia y, si hay red, la actualiza por detrás.
 // Al publicar cambios hay que subir VERSION para que los teléfonos descarguen la copia nueva.
-const VERSION = "paso-a-py-v3";
+const VERSION = "paso-a-py-v4";
 const CACHE_FUENTES = "paso-a-py-fuentes";
 const ARCHIVOS = [
   "./",
@@ -11,6 +11,15 @@ const ARCHIVOS = [
   "contenido-u2.js",
   "contenido-u3.js",
   "contenido-u4.js",
+  "linux-u1.js",
+  "linux-u2.js",
+  "linux-u3.js",
+  "linux-u4.js",
+  "linux-u5.js",
+  "linux-u6.js",
+  "linux-u7.js",
+  "linux-u8.js",
+  "terminal.js",
   "manifest.webmanifest",
   "iconos/icono-192.png",
   "iconos/icono-512.png",
@@ -51,8 +60,18 @@ self.addEventListener("install", evento => {
 self.addEventListener("activate", evento => {
   evento.waitUntil((async () => {
     const llaves = await caches.keys();
-    await Promise.all(llaves.filter(k => k.startsWith("paso-a-py-v") && k !== VERSION).map(k => caches.delete(k)));
+    const viejas = llaves.filter(k => k.startsWith("paso-a-py-v") && k !== VERSION);
+    await Promise.all(viejas.map(k => caches.delete(k)));
     await self.clients.claim();
+    // Las versiones 1 a 3 no se recargan solas al llegar una nueva: la ventana abierta seguiría con el juego
+    // anterior hasta cerrar la app dos veces. Se recarga desde aquí; la lección a medias se retoma sola.
+    // (De la versión 4 en adelante la propia página lo hace, cuando no interrumpe nada.)
+    // No se espera a que terminen de recargarse: esas cargas las atiende este mismo service worker, y no puede
+    // atenderlas hasta que termine de activarse. Esperarlas aquí dejaría la página cargando sin fin.
+    if (viejas.some(k => /^paso-a-py-v[123]$/.test(k))) {
+      const ventanas = await self.clients.matchAll({ type: "window" });
+      ventanas.forEach(v => { try { v.navigate(v.url).catch(() => null); } catch (e) { /* sin recarga: queda como antes */ } });
+    }
   })());
 });
 

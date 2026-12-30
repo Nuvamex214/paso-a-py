@@ -1,7 +1,7 @@
 {
   "name": "Paso a Py",
   "short_name": "Paso a Py",
-  "description": "Práctica de los fundamentos de Python en lecciones cortas.",
+  "description": "Práctica de los fundamentos de Python y de Linux en lecciones cortas.",
   "lang": "es",
   "start_url": "./",
   "scope": "./",
