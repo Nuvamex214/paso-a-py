@@ -18,6 +18,9 @@
     lec.preguntas.forEach(p => { PREGUNTAS.set(p.id, p); CURSO_DE.set(p.id, curso); });
   })));
   const TERMINAL = window.PASO_TERMINAL || null;
+  // Los sonidos son opcionales: si sonido.js no cargó o el navegador no puede sonar, el juego sigue en silencio.
+  const SONIDO = window.PASO_SONIDO && window.PASO_SONIDO.disponible ? window.PASO_SONIDO : null;
+  const suena = (nombre, dato) => { if (SONIDO) try { SONIDO.tocar(nombre, dato); } catch (e) { /* sin sonido */ } };
 
   /* ---------- utilidades ---------- */
 
@@ -62,6 +65,8 @@
     chuleta: svg(trazo("M6 4h9l3 3v13H6zM9.5 10h5M9.5 14h5")),
     terminal: svg(trazo("M5 7l5 5-5 5M12.5 17H19")),
     reinicio: svg(trazo("M5 12a7 7 0 1 0 2.2-5.1M5 5v4.5h4.5")),
+    sonido: svg(trazo("M4 9.5h3.5L12 6v12l-4.5-3.5H4zM15.5 9.2a4 4 0 0 1 0 5.6M18.3 6.6a7.6 7.6 0 0 1 0 10.8")),
+    silencio: svg(trazo("M4 9.5h3.5L12 6v12l-4.5-3.5H4zM16 9.5l5 5M21 9.5l-5 5")),
   };
   // Cara del pingüino: va sobre la lección que toca en el curso de Linux.
   const CARA_LINUX = `<svg class="cara" viewBox="0 0 64 84" aria-hidden="true">
@@ -406,6 +411,12 @@
       <span class="marcador xp" title="Puntos de experiencia">${ICONO.rayo}<span>${E.xp} XP</span></span>
     </div>`;
   };
+  // El botón de sonido: un icono en la barra de la lección y, con texto, en la ruta. Sin sonido disponible no se dibuja.
+  const dentroSonido = conTexto => {
+    const on = SONIDO.encendido();
+    return (on ? ICONO.sonido : ICONO.silencio) + (conTexto ? `<span>Sonido: ${on ? "activado" : "apagado"}</span>` : "");
+  };
+  const botonSonido = conTexto => (!SONIDO ? "" : `<button type="button" class="${conTexto ? "sonido-texto" : "icono"} sonido" data-accion="sonido"${conTexto ? ' data-texto="1"' : ""} aria-pressed="${SONIDO.encendido()}" aria-label="Sonido"${conRaton ? ' title="Sonido"' : ""}>${dentroSonido(conTexto)}</button>`);
   // En una pantalla ancha (computadora) la navegación va en una barra lateral; en el teléfono esa barra no se
   // muestra y quedan el encabezado y las pestañas de abajo. Las dos formas están siempre en la página y la hoja
   // de estilos elige cuál se ve: así, al cambiar el tamaño de la ventana no se pierde nada de lo que hay en pantalla.
@@ -415,7 +426,7 @@
     <p class="marca" aria-hidden="true">Paso a Py</p>
     ${selectorCurso()}
     <nav class="riel-nav" aria-label="Secciones">${botonesNav(activa)}</nav>
-    ${marcadores()}
+    <div class="riel-pie">${marcadores()}${botonSonido(true)}</div>
   </div>`;
   // Para cambiar de curso. El otro curso avisa con un número si tiene repasos pendientes.
   const selectorCurso = () => (CURSOS.length < 2 ? "" : `<div class="cursos" role="group" aria-label="Curso">${CURSOS.map(c => {
@@ -521,7 +532,7 @@
         ${aMedias}
         ${tarjeta}
         ${curso.unidades.map(pintarUnidad).join("")}
-        <div class="pie-ruta"><p>${pie}</p><p id="pie-conexion" hidden></p></div>
+        <div class="pie-ruta"><p>${pie}</p><p id="pie-conexion" hidden></p>${botonSonido(true)}</div>
       </main>
       ${pestanas("ruta")}
     </div>`;
@@ -1145,8 +1156,10 @@
           a.disabled = c.disabled = true;
           sellar(a, true, "Unido"); sellar(c, true, "Unido");
           unidos++;
+          if (unidos < n) suena("par", unidos);   // el último par ya lo celebra el veredicto
         } else {
           errores++;
+          suena("tropiezo");
           a.classList.add("mal"); c.classList.add("mal");
           setTimeout(() => { a.classList.remove("mal"); c.classList.remove("mal"); }, 450);
         }
@@ -1305,6 +1318,7 @@
         <button class="icono" data-accion="pedir-salir" aria-label="Salir de la sesión"${conRaton ? ' title="Salir (Esc)"' : ""}>${ICONO.equis}</button>
         <div class="avance" role="progressbar" aria-label="Avance de la sesión" aria-valuemin="0" aria-valuemax="${ses.total}" aria-valuenow="${ses.resueltas}"><span style="width:${Math.min(100, (ses.resueltas / ses.total) * 100)}%"></span></div>
         <span class="avance-num">${ses.resueltas}/${ses.total}</span>
+        ${botonSonido(false)}
       </div>
       <main class="rollo"><div class="pregunta">
         <div class="planteo">
@@ -1374,6 +1388,7 @@
     ses.espera = true;
     tocar();
     guardarSesion();
+    suena(bien ? "acierto" : "error");
 
     const muelle = raiz.querySelector("#muelle"), veredicto = raiz.querySelector("#veredicto"), boton = raiz.querySelector("#accion");
     const correcta = bien ? "" : respuestaCorrecta(q);
@@ -1442,6 +1457,7 @@
     try { if (!window.claude && navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {}); } catch (e) { /* opcional */ }
     resumen.racha = rachaViva();
     ir("fin", resumen);
+    suena("fin", resumen.estrellas);
   }
 
   function pintarFin() {
@@ -1546,6 +1562,13 @@
       case "comprobar": comprobar(); break;
       case "continuar": bloqueoHasta = performance.now() + 450; continuar(); break;
       case "pedir-salir": pedirSalir(); break;
+      case "sonido": {
+        if (!SONIDO) break;
+        const on = SONIDO.alternar();
+        // Se actualizan los botones en su sitio: volver a dibujar la pantalla reiniciaría la pregunta.
+        raiz.querySelectorAll('[data-accion="sonido"]').forEach(b => { b.setAttribute("aria-pressed", String(on)); b.innerHTML = dentroSonido(!!b.dataset.texto); });
+        break;
+      }
       case "cerrar-velo": if (e.target === el || el.tagName === "BUTTON") cerrarVelo(); break;
       case "salir": {
         const foco = ses && ses.lecId;

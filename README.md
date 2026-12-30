@@ -41,6 +41,7 @@ El progreso de la computadora y el del teléfono son independientes: cada uno gu
 - `contenido-u1.js` a `contenido-u4.js`: preguntas de Python, una unidad por archivo. Los campos están explicados al inicio de `contenido-u1.js`.
 - `linux-u1.js` a `linux-u8.js`: preguntas de Linux. Los campos están explicados más abajo. Se registran en `window.PASO.linux`, aparte de las de Python (`window.PASO.unidades`): así una copia vieja de `app.js`, que no sabe mostrarlas, no las ve si un teléfono queda a medio actualizar.
 - `terminal.js`: la terminal simulada (un Linux de mentira: carpetas, permisos, alias, tuberías, redirecciones y unos 90 comandos). Lo que no tiene lo dice con una nota que empieza con «simulador:», en vez de inventar un error.
+- `sonido.js`: los sonidos (campanitas al acertar, dos notas suaves de madera al fallar, una campanita por cada par unido y un remate con estrellas al terminar). No hay archivos de audio: se fabrican al momento con Web Audio, así que también suenan sin conexión. Se apagan con el botón de la bocina (en la barra de la lección y en la ruta) y la preferencia se recuerda en el dispositivo. En iPhone respetan el interruptor de silencio. Si el archivo falta, el juego funciona igual, callado.
 - `sw.js` y `manifest.webmanifest`: lo que permite instalarla y usarla sin conexión.
 - `iconos/`: íconos de la app.
 - `herramientas/`: utilidades que no forman parte del juego.
@@ -119,3 +120,5 @@ await __t.unidad("u101", (q, n) => n % 3 === 0) // una de cada tres mal a la pri
 ```
 
 Devuelve la lista de lo que no salió como debía (una respuesta mal calificada, un botón fuera de la pantalla, un error de JavaScript).
+
+Después de publicar, `python3 herramientas/probar_publicado.py` abre el sitio público en un Chrome sin ventana, con un perfil temporal, y comprueba que la copia sin conexión se instala y que el juego abre sin red.

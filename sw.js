@@ -1,7 +1,7 @@
 // Paso a Py sin conexión. Guarda la app completa en el dispositivo la primera vez que se abre
 // con internet; después responde desde esa copia y, si hay red, la actualiza por detrás.
 // Al publicar cambios hay que subir VERSION para que los teléfonos descarguen la copia nueva.
-const VERSION = "paso-a-py-v4";
+const VERSION = "paso-a-py-v5";
 const CACHE_FUENTES = "paso-a-py-fuentes";
 const ARCHIVOS = [
   "./",
@@ -20,6 +20,7 @@ const ARCHIVOS = [
   "linux-u7.js",
   "linux-u8.js",
   "terminal.js",
+  "sonido.js",
   "manifest.webmanifest",
   "iconos/icono-192.png",
   "iconos/icono-512.png",

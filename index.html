@@ -519,6 +519,16 @@ code {
   .sesion pre { padding-inline: 12px; font-size: 13px; }
 }
 
+/* ---------- sonido ---------- */
+.icono.sonido { color: var(--tinta-suave); }
+.icono.sonido svg { width: 22px; height: 22px; }
+.sonido-texto {
+  justify-self: start; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0;
+  border: 0; background: none; color: var(--tinta-suave); font-size: 14px; font-weight: 600;
+}
+.sonido-texto svg { width: 20px; height: 20px; }
+.sonido-texto[aria-pressed="true"] { color: var(--azul); }
+
 /* ---------- computadora ---------- */
 /* El planteamiento de la pregunta (enunciado, pista, ejemplos) va en su propio bloque: en el teléfono queda
    encima de la zona de respuesta y, en pantallas anchas, las tareas de terminal lo ponen a un lado. */
@@ -547,6 +557,7 @@ code {
   .tecla:hover, .editor-pie button:hover { background: #34486F; }
   .chuleta-lec summary:hover { color: var(--azul); }
   .enlace:hover { text-decoration-thickness: 2px; }
+  .sonido-texto:hover { color: var(--azul); }
   /* Sobre los fondos oscuros, la barra de desplazamiento de Windows sería blanca. */
   .term-pantalla, .editor-texto, .paginador-texto, .codigo { scrollbar-color: #3D527C transparent; scrollbar-width: thin; }
   /* Con teclado físico sobran Tab, las flechas y ^C. Los símbolos se quedan, porque no siempre es fácil hallarlos
@@ -586,7 +597,9 @@ code {
   .riel-nav { display: grid; gap: 4px; }
   .riel-nav .pestana { flex-direction: row; justify-content: flex-start; gap: 14px; min-height: 50px; padding: 0 14px; border-radius: 12px; font-size: 16px; font-weight: 700; }
   .riel-nav .pestana[aria-current="page"] { background: rgba(var(--azul-rgb), .11); }
-  .riel .marcadores { margin-top: auto; flex-wrap: wrap; }
+  .riel-pie { margin-top: auto; display: grid; gap: 6px; justify-items: start; }
+  .riel .marcadores { flex-wrap: wrap; }
+  .con-riel .pie-ruta .sonido { display: none; }   /* en pantalla ancha el botón de sonido ya está en la barra lateral */
   .con-riel > .pestanas { display: none; }
   /* El título de la ruta sigue ahí para quien usa lector de pantalla; lo demás del encabezado ya está en la barra lateral. */
   .con-riel > .tope { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); }
@@ -665,6 +678,7 @@ code, pre, .ficha, .pieza, .renglon, .par.mono, .escribe-campo, .traza td, .arma
 <script src="linux-u7.js"></script>
 <script src="linux-u8.js"></script>
 <script src="terminal.js"></script>
+<script src="sonido.js"></script>
 <script src="app.js"></script>
 <script>
   // Copia para usar sin conexión. Solo aplica cuando la página vive en su propio sitio;
